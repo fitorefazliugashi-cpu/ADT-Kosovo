@@ -1,0 +1,3951 @@
+{
+  "aeroplan": {
+    "word": "aeroplan",
+    "definition": "Mjet fluturues që përdoret për transportin e njerëzve ose mallrave.",
+    "variations": [
+      "aeroplan",
+      "aeroplanë",
+      "aeroplani",
+      "aeroplanët"
+    ],
+    "emoji": "✈️☁️"
+  },
+  "aeroport": {
+    "word": "aeroport",
+    "definition": "Vend nga ku nisen dhe arrijnë aeroplanët.",
+    "variations": [
+      "aeroport",
+      "aeroporti",
+      "aeroporte"
+    ],
+    "emoji": "🛫🏢"
+  },
+  "afërsisht": {
+    "word": "afërsisht",
+    "definition": "Jo saktësisht, por shumë pranë një vlere.",
+    "variations": [
+      "afërsisht"
+    ],
+    "emoji": "≈📏"
+  },
+  "akronim": {
+    "word": "akronim",
+    "definition": "Fjalë e formuar nga shkronjat e para të disa fjalëve.",
+    "variations": [
+      "akronim",
+      "akronimi",
+      "akronime"
+    ],
+    "emoji": "🔤🧩"
+  },
+  "ana e djathtë": {
+    "word": "ana e djathtë",
+    "definition": "Pjesa që ndodhet në anën e djathtë të një ekuacioni ose inekuacioni.",
+    "variations": [
+      "ana e djathtë",
+      "anën e djathtë"
+    ],
+    "emoji": "➡️🟰"
+  },
+  "ana e majtë": {
+    "word": "ana e majtë",
+    "definition": "Pjesa që ndodhet në anën e majtë të një ekuacioni ose inekuacioni.",
+    "variations": [
+      "ana e majtë",
+      "anën e majtë"
+    ],
+    "emoji": "⬅️🟰"
+  },
+  "analizë": {
+    "word": "analizë",
+    "definition": "Shqyrtim i kujdesshëm i të dhënave për të nxjerrë përfundime.",
+    "variations": [
+      "analizimi",
+      "analizon",
+      "analizojë"
+    ],
+    "emoji": "📈🧠"
+  },
+  "analizo": {
+    "word": "analizo",
+    "definition": "Shiko me kujdes dhe mendo për të kuptuar më mirë një problem ose të dhëna.",
+    "variations": [
+      "analizo",
+      "analizoj",
+      "analizon",
+      "analizë"
+    ],
+    "emoji": "🔍🧠"
+  },
+  "anketë": {
+    "word": "anketë",
+    "definition": "Mënyrë për të mbledhur mendime ose përgjigje nga një grup njerëzish.",
+    "variations": [
+      "anketë",
+      "anketa",
+      "anketën"
+    ],
+    "emoji": "🗒️❓"
+  },
+  "ar": {
+    "word": "ar",
+    "definition": "Njësi për matjen e sipërfaqeve të tokës. Një ar është i barabartë me 100 metra katrorë.",
+    "variations": [
+      "ar",
+      "ari",
+      "a"
+    ],
+    "emoji": "🌾📏"
+  },
+  "asociative": {
+    "word": "asociative",
+    "definition": "Veti që tregon se kur numrat grupohen ndryshe në mbledhje ose shumëzim, rezultati nuk ndryshon.",
+    "variations": [
+      "asociative",
+      "vetia asociative"
+    ],
+    "emoji": "🧩➕✖️"
+  },
+  "atlet": {
+    "word": "atlet",
+    "definition": "Njeri që merret me gara sportive, sidomos me vrapim.",
+    "variations": [
+      "atlet",
+      "atleti",
+      "atletë"
+    ],
+    "emoji": "🏃🏅"
+  },
+  "banor": {
+    "word": "banor",
+    "definition": "Njeri që jeton në një vend, qytet ose shtet.",
+    "variations": [
+      "banor",
+      "banorë",
+      "banorët"
+    ],
+    "emoji": "🏠👨‍👩‍👧‍👦"
+  },
+  "barabartë": {
+    "word": "barabartë",
+    "definition": "Që ka të njëjtën vlerë ose të njëjtin rezultat si diçka tjetër.",
+    "variations": [
+      "barabartë",
+      "barabarta",
+      "barabarta me"
+    ],
+    "emoji": "🟰⚖️"
+  },
+  "barabrinjës": {
+    "word": "barabrinjës",
+    "definition": "Që i ka të gjitha brinjët me gjatësi të njëjtë.",
+    "variations": [
+      "barabrinjës",
+      "trekëndëshi barabrinjës"
+    ],
+    "emoji": "🔺📏"
+  },
+  "barakrahësh": {
+    "word": "barakrahësh",
+    "definition": "Që i ka dy brinjë me gjatësi të barabartë.",
+    "variations": [
+      "barakrahësh",
+      "trekëndëshi barakrahësh"
+    ],
+    "emoji": "🔻📐"
+  },
+  "barazi": {
+    "word": "barazi",
+    "definition": "Fjali matematike ku dy anët kanë të njëjtën vlerë dhe lidhen me shenjën =.",
+    "variations": [
+      "barazi",
+      "barazia",
+      "barazime"
+    ],
+    "emoji": "🟰⚖️"
+  },
+  "barazim": {
+    "word": "barazim",
+    "definition": "Shenjë ose marrëdhënie që tregon se dy anë kanë të njëjtën vlerë.",
+    "variations": [
+      "barazim",
+      "barazimit",
+      "barabartë",
+      "barazimit"
+    ],
+    "emoji": "🟰⚖️"
+  },
+  "bashkësi": {
+    "word": "bashkësi",
+    "definition": "Grup elementesh ose pikash që merren së bashku.",
+    "variations": [
+      "bashkësi",
+      "bashkësia",
+      "bashkësië"
+    ],
+    "emoji": "🧩📚"
+  },
+  "bashkësi boshe": {
+    "word": "bashkësi boshe",
+    "definition": "Bashkësi që nuk ka asnjë element.",
+    "variations": [
+      "bashkësi boshe",
+      "bashkësia boshe"
+    ],
+    "emoji": "∅⭕"
+  },
+  "bazë": {
+    "word": "bazë",
+    "definition": "Numri kryesor në një fuqi, ai që shumëzohet me vetveten.",
+    "variations": [
+      "bazë",
+      "baza",
+      "bazën"
+    ],
+    "emoji": "🔢📍"
+  },
+  "bosht numerik": {
+    "word": "bosht numerik",
+    "definition": "Vijë ku vendosen numrat sipas radhës për të parë pozitën e tyre.",
+    "variations": [
+      "boshti numerik",
+      "boshtin numerik",
+      "boshte numerike"
+    ],
+    "emoji": "📏🔢"
+  },
+  "brinjë": {
+    "word": "brinjë",
+    "definition": "Secila anë e drejtë e një figure gjeometrike.",
+    "variations": [
+      "brinjë",
+      "brinja",
+      "brinjët",
+      "brinjëve"
+    ],
+    "emoji": "📏⬜"
+  },
+  "brinjëndryshëm": {
+    "word": "brinjëndryshëm",
+    "definition": "Që i ka të gjitha brinjët me gjatësi të ndryshme.",
+    "variations": [
+      "brinjëndryshëm",
+      "trekëndëshi brinjëndryshëm"
+    ],
+    "emoji": "🔺📏"
+  },
+  "buxhet": {
+    "word": "buxhet",
+    "definition": "Plani për mënyrën se si do të përdoren paratë.",
+    "variations": [
+      "buxhet",
+      "buxheti",
+      "buxhetin"
+    ],
+    "emoji": "📊💵"
+  },
+  "centilitër": {
+    "word": "centilitër",
+    "definition": "Njësi e vogël për matjen e lëngjeve.",
+    "variations": [
+      "centilitër",
+      "centilitra",
+      "cl"
+    ],
+    "emoji": "💦🧪"
+  },
+  "centimetër": {
+    "word": "centimetër",
+    "definition": "Njësi e vogël për matjen e gjatësisë. 100 centimetra bëjnë 1 metër.",
+    "variations": [
+      "centimetër",
+      "centimetri",
+      "centimetra",
+      "centimetrat"
+    ],
+    "emoji": "📏🔹"
+  },
+  "centimetër katror": {
+    "word": "centimetër katror",
+    "definition": "Njësi për matjen e sipërfaqes së vogël. Është sipërfaqja e një katrori me brinjë 1 centimetër.",
+    "variations": [
+      "centimetër katror",
+      "centimetra katror",
+      "cm²"
+    ],
+    "emoji": "◻️📏"
+  },
+  "centimetër kub": {
+    "word": "centimetër kub",
+    "definition": "Njësi e vogël për matjen e vëllimit. Është vëllimi i një kubi me brinjë 1 centimetër.",
+    "variations": [
+      "centimetër kub",
+      "centimetra kub",
+      "cm³"
+    ],
+    "emoji": "🧊◻️"
+  },
+  "cilindër": {
+    "word": "cilindër",
+    "definition": "Trup gjeometrik me dy baza rrethore të njëjta dhe një sipërfaqe të lakuar.",
+    "variations": [
+      "cilindri",
+      "cilindra",
+      "cilindrit"
+    ],
+    "emoji": "🥫⭕"
+  },
+  "çmim": {
+    "word": "çmim",
+    "definition": "Shuma e parave që duhet paguar për një gjë.",
+    "variations": [
+      "çmim",
+      "çmimi",
+      "çmimet"
+    ],
+    "emoji": "🏷️💶"
+  },
+  "decilitër": {
+    "word": "decilitër",
+    "definition": "Njësi më e vogël se litri për matjen e lëngjeve.",
+    "variations": [
+      "decilitër",
+      "decilitra",
+      "dl"
+    ],
+    "emoji": "💧🧪"
+  },
+  "decimetër": {
+    "word": "decimetër",
+    "definition": "Njësi matëse e gjatësisë. 10 decimetra bëjnë 1 metër.",
+    "variations": [
+      "decimetër",
+      "decimetri",
+      "decimetra",
+      "decimetrat"
+    ],
+    "emoji": "📏🔟"
+  },
+  "decimetër katror": {
+    "word": "decimetër katror",
+    "definition": "Njësi e vogël për matjen e sipërfaqes. Është sipërfaqja e një katrori me brinjë 1 decimetër.",
+    "variations": [
+      "decimetër katror",
+      "decimetra katror",
+      "dm²"
+    ],
+    "emoji": "◽📐"
+  },
+  "decimetër kub": {
+    "word": "decimetër kub",
+    "definition": "Njësi e vëllimit që tregon vëllimin e një kubi me brinjë 1 decimetër.",
+    "variations": [
+      "decimetër kub",
+      "decimetra kub",
+      "dm³"
+    ],
+    "emoji": "🧊◽"
+  },
+  "dekagram": {
+    "word": "dekagram",
+    "definition": "Njësi e vogël për matjen e masës.",
+    "variations": [
+      "dekagram",
+      "dekagrami",
+      "dekagramë",
+      "dg"
+    ],
+    "emoji": "⚖️🍎"
+  },
+  "dekalitër": {
+    "word": "dekalitër",
+    "definition": "Njësi më e madhe se litri për matjen e lëngjeve.",
+    "variations": [
+      "dekalitër",
+      "dekalitra",
+      "dkl"
+    ],
+    "emoji": "🪣💧"
+  },
+  "dekametër katror": {
+    "word": "dekametër katror",
+    "definition": "Njësi më e madhe se metri katror për matjen e sipërfaqes.",
+    "variations": [
+      "dekametër katror",
+      "dekametra katror",
+      "dam²"
+    ],
+    "emoji": "⬛📏"
+  },
+  "deklaratë": {
+    "word": "deklaratë",
+    "definition": "Një fjali ose pohim që tregon diçka.",
+    "variations": [
+      "deklaratë",
+      "deklarata",
+      "deklaratare"
+    ],
+    "emoji": "💬📝"
+  },
+  "dhjetëmijëshe": {
+    "word": "dhjetëmijëshe",
+    "definition": "Grup prej dhjetë mijë njësish ose vendi i dhjetëmijësheve në numër.",
+    "variations": [
+      "dhjetëmijëshet",
+      "dhjetëmijëshes"
+    ],
+    "emoji": "🔟1️⃣0️⃣0️⃣0️⃣🔢"
+  },
+  "dhjetëshe": {
+    "word": "dhjetëshe",
+    "definition": "Grup prej dhjetë njësish ose vendi i dhjetësheve në numër.",
+    "variations": [
+      "dhjetëshet",
+      "dhjetëshes"
+    ],
+    "emoji": "🔟🔢"
+  },
+  "diagram": {
+    "word": "diagram",
+    "definition": "Paraqitje me figura, shenja ose shtylla që ndihmon të kuptohen të dhënat më lehtë.",
+    "variations": [
+      "diagram",
+      "diagrami",
+      "diagrame"
+    ],
+    "emoji": "📈📉"
+  },
+  "Diagrami i Venit": {
+    "word": "Diagrami i Venit",
+    "definition": "Mënyrë paraqitjeje me rrathë për të treguar lidhjet mes bashkësive.",
+    "variations": [
+      "Diagrami i Venit",
+      "diagram të Venit",
+      "diagramin e Venit"
+    ],
+    "emoji": "⭕⭕🔗"
+  },
+  "diametër": {
+    "word": "diametër",
+    "definition": "Segment që lidh dy pika të rrethit dhe kalon nëpër qendër.",
+    "variations": [
+      "diametri",
+      "diametra",
+      "diametrin"
+    ],
+    "emoji": "↔️⭕"
+  },
+  "diferencë": {
+    "word": "diferencë",
+    "definition": "Emër tjetër për rezultatin e zbritjes së dy numrave.",
+    "variations": [
+      "diferencë",
+      "diferenca",
+      "diferencën"
+    ],
+    "emoji": "➖📐"
+  },
+  "disjunkte": {
+    "word": "disjunkte",
+    "definition": "Dy bashkësi që nuk kanë asnjë element të përbashkët.",
+    "variations": [
+      "disjunkte",
+      "bashkësi disjunkte"
+    ],
+    "emoji": "🚫∩∅"
+  },
+  "distancë": {
+    "word": "distancë",
+    "definition": "Largësia nga një vend te një vend tjetër.",
+    "variations": [
+      "distancë",
+      "distanca",
+      "distanca në kilometra",
+      "distanca"
+    ],
+    "emoji": "📏🗺️"
+  },
+  "distributive": {
+    "word": "distributive",
+    "definition": "Veti që tregon se shumëzimi mund të shpërndahet mbi mbledhjen.",
+    "variations": [
+      "distributive",
+      "vetia distributive"
+    ],
+    "emoji": "✖️➕📐"
+  },
+  "ditë": {
+    "word": "ditë",
+    "definition": "Kohëzgjatje prej 24 orësh.",
+    "variations": [
+      "ditë",
+      "dita",
+      "ditët"
+    ],
+    "emoji": "🌞📅"
+  },
+  "donacion": {
+    "word": "donacion",
+    "definition": "Para ose ndihmë që jepet për një qëllim të mirë.",
+    "variations": [
+      "donacion",
+      "donacioni",
+      "donacionin"
+    ],
+    "emoji": "🎁🤝"
+  },
+  "drejtëz": {
+    "word": "drejtëz",
+    "definition": "Vijë e drejtë që vazhdon pa fund në të dy drejtimet.",
+    "variations": [
+      "drejtëz",
+      "drejtëza",
+      "drejtëzës",
+      "drejtëzat"
+    ],
+    "emoji": "📏↔️"
+  },
+  "drejtëz numerike": {
+    "word": "drejtëz numerike",
+    "definition": "Vijë ku numrat vendosen sipas radhës nga më i vogli te më i madhi.",
+    "variations": [
+      "drejtëz numerike",
+      "drejtëza numerike",
+      "drejtëzat numerike"
+    ],
+    "emoji": "📏🔢"
+  },
+  "drejtëza e simetrisë": {
+    "word": "drejtëza e simetrisë",
+    "definition": "Vija që e ndan figurën në dy pjesë të barabarta dhe të njëjta si pasqyrë.",
+    "variations": [
+      "drejtëza e simetrisë",
+      "drejtëz simetrie",
+      "drejtëzën e simetrisë"
+    ],
+    "emoji": "🪞📏✂️"
+  },
+  "drejtëzë e simetrisë": {
+    "word": "drejtëzë e simetrisë",
+    "definition": "Vijë që e ndan figurën në dy pjesë të barabarta dhe të njëjta.",
+    "variations": [
+      "drejtëzë e simetrisë",
+      "drejtëza e simetrisë",
+      "drejtëzën e simetrisë"
+    ],
+    "emoji": "🪞➖"
+  },
+  "drejtkëndësh": {
+    "word": "drejtkëndësh",
+    "definition": "Figurë gjeometrike me katër kënde të drejta, ku brinjët përballë janë të barabarta.",
+    "variations": [
+      "drejtkëndësh",
+      "drejtkëndëshi",
+      "drejtkëndëshit",
+      "drejtkëndësha"
+    ],
+    "emoji": "▭📏"
+  },
+  "dydimensional": {
+    "word": "dydimensional",
+    "definition": "Që ka vetëm gjatësi dhe gjerësi, jo trashësi.",
+    "variations": [
+      "dydimensionale",
+      "dydimensionalë"
+    ],
+    "emoji": "📄📐"
+  },
+  "dyfish": {
+    "word": "dyfish",
+    "definition": "Dy herë më shumë se një vlerë tjetër.",
+    "variations": [
+      "dyfish",
+      "dyfishi"
+    ],
+    "emoji": "✖️2️⃣🔢"
+  },
+  "dyqan": {
+    "word": "dyqan",
+    "definition": "Vend ku shiten produkte.",
+    "variations": [
+      "dyqan",
+      "dyqane",
+      "dyqani",
+      "dyqanet"
+    ],
+    "emoji": "🏬🛍️"
+  },
+  "dysheme": {
+    "word": "dysheme",
+    "definition": "Pjesa e poshtme e një dhome ose salle ku ecim.",
+    "variations": [
+      "dysheme",
+      "dyshemeja",
+      "dyshemenë"
+    ],
+    "emoji": "🏟️⬜"
+  },
+  "e mundur": {
+    "word": "e mundur",
+    "definition": "Diçka që mund të ndodhë, por jo patjetër.",
+    "variations": [
+      "i mundur",
+      "e mundur",
+      "të mundura"
+    ],
+    "emoji": "🤷✨"
+  },
+  "e pamundur": {
+    "word": "e pamundur",
+    "definition": "Diçka që nuk mund të ndodhë.",
+    "variations": [
+      "i pamundur",
+      "e pamundur",
+      "të pamundura"
+    ],
+    "emoji": "🚫❌"
+  },
+  "e panjohur": {
+    "word": "e panjohur",
+    "definition": "Sasi që nuk dihet ende dhe zakonisht shënohet me një shkronjë, si x.",
+    "variations": [
+      "e panjohur",
+      "panjohur"
+    ],
+    "emoji": "❓🔠"
+  },
+  "e sigurt": {
+    "word": "e sigurt",
+    "definition": "Diçka që do të ndodhë patjetër.",
+    "variations": [
+      "i sigurt",
+      "e sigurt",
+      "të sigurt"
+    ],
+    "emoji": "✅🔒"
+  },
+  "eksponent": {
+    "word": "eksponent",
+    "definition": "Numri i vogël te fuqia që tregon sa herë shumëzohet baza me veten.",
+    "variations": [
+      "eksponent",
+      "eksponenti",
+      "eksponentit"
+    ],
+    "emoji": "🔼🔢"
+  },
+  "ekuacion": {
+    "word": "ekuacion",
+    "definition": "Barazi matematike ku një numër i panjohur duhet gjetur.",
+    "variations": [
+      "ekuacion",
+      "ekuacione",
+      "ekuacionet"
+    ],
+    "emoji": "🟰🔍"
+  },
+  "ekuip": {
+    "word": "ekuip",
+    "definition": "Grup njerëzish që punojnë ose luajnë bashkë për një qëllim.",
+    "variations": [
+      "ekip",
+      "ekipi",
+      "ekipe"
+    ],
+    "emoji": "👥🏀"
+  },
+  "ekuivalente": {
+    "word": "ekuivalente",
+    "definition": "Që kanë të njëjtën vlerë ose kuptim në matematikë.",
+    "variations": [
+      "ekuivalent",
+      "ekuivalente",
+      "ekuivalenca"
+    ],
+    "emoji": "🟰⚖️"
+  },
+  "element": {
+    "word": "element",
+    "definition": "Secila gjë ose pjesë që bën pjesë në një bashkësi.",
+    "variations": [
+      "element",
+      "elemente",
+      "elementet",
+      "elementi"
+    ],
+    "emoji": "🧩🔹"
+  },
+  "emergjent": {
+    "word": "emergjent",
+    "definition": "Që ka nevojë për ndihmë të menjëhershme.",
+    "variations": [
+      "emergjent",
+      "emergjente",
+      "emergjenca"
+    ],
+    "emoji": "🚨⚠️"
+  },
+  "emërues": {
+    "word": "emërues",
+    "definition": "Numri që shkruhet poshtë në një thyesë. Ai tregon në sa pjesë të barabarta është ndarë tërësia.",
+    "variations": [
+      "emërues",
+      "emëruesi",
+      "emëruesin",
+      "emëruesit"
+    ],
+    "emoji": "🔻🔢"
+  },
+  "emërues i njëjtë": {
+    "word": "emërues i njëjtë",
+    "definition": "Kur dy ose më shumë thyesa kanë të njëjtin numër poshtë vijës së thyesës.",
+    "variations": [
+      "emërues të njëjtë",
+      "emëruesit e njëjtë"
+    ],
+    "emoji": "🟰➗"
+  },
+  "emërues i përbashkët": {
+    "word": "emërues i përbashkët",
+    "definition": "Numër i njëjtë që përdoret poshtë në dy ose më shumë thyesa, që ato të krahasohen ose të mblidhen më lehtë.",
+    "variations": [
+      "emërues të përbashkët",
+      "emëruesin e përbashkët"
+    ],
+    "emoji": "🤝➗"
+  },
+  "euro": {
+    "word": "euro",
+    "definition": "Njësi parash që përdoret në Kosovë dhe në disa vende të tjera.",
+    "variations": [
+      "euro",
+      "euroshe",
+      "eurosheve"
+    ],
+    "emoji": "💶🇪🇺"
+  },
+  "fabrikë": {
+    "word": "fabrikë",
+    "definition": "Vend ku prodhohen shumë gjëra me makineri dhe punëtorë.",
+    "variations": [
+      "fabrikë",
+      "fabrika",
+      "fabrikae",
+      "fabrikat"
+    ],
+    "emoji": "🏭⚙️"
+  },
+  "faktor": {
+    "word": "faktor",
+    "definition": "Secili numër që shumëzohet për të gjetur prodhimin.",
+    "variations": [
+      "faktor",
+      "faktori",
+      "faktorët",
+      "faktorin"
+    ],
+    "emoji": "✖️🧩"
+  },
+  "familja e numrave": {
+    "word": "familja e numrave",
+    "definition": "Grup prej tre numrash që lidhen mes tyre dhe me ta mund të shkruhen katër barazime.",
+    "variations": [
+      "familja e numrave",
+      "familjen e numrave"
+    ],
+    "emoji": "👨‍👩‍👧🔢"
+  },
+  "faqe": {
+    "word": "faqe",
+    "definition": "Pjesa e sheshtë e një trupi gjeometrik.",
+    "variations": [
+      "faqja",
+      "faqet"
+    ],
+    "emoji": "⬜📦"
+  },
+  "fidan": {
+    "word": "fidan",
+    "definition": "Bimë e re, e vogël, që mbillet për t’u rritur më vonë.",
+    "variations": [
+      "fidan",
+      "fidanë",
+      "fidanit",
+      "fidanëve"
+    ],
+    "emoji": "🌱🌿"
+  },
+  "figurë": {
+    "word": "figurë",
+    "definition": "Vizatim ose formë që përdoret për të treguar një ide matematikore.",
+    "variations": [
+      "figurë",
+      "figura",
+      "figurës",
+      "figurat"
+    ],
+    "emoji": "🔷🖍️"
+  },
+  "figurë gjeometrike": {
+    "word": "figurë gjeometrike",
+    "definition": "Formë në matematikë, si katrori, trekëndëshi ose rrethi.",
+    "variations": [
+      "figurat gjeometrike",
+      "figurës gjeometrike",
+      "figurash gjeometrike"
+    ],
+    "emoji": "📐🔷"
+  },
+  "figurë simetrike": {
+    "word": "figurë simetrike",
+    "definition": "Figurë që ka pjesë të barabarta në të dy anët e drejtëzës së simetrisë.",
+    "variations": [
+      "figurë simetrike",
+      "figura simetrike",
+      "figurat simetrike"
+    ],
+    "emoji": "🔷🪞"
+  },
+  "figurë tredimensionale": {
+    "word": "figurë tredimensionale",
+    "definition": "Figurë që ka tri përmasa: gjatësi, gjerësi dhe lartësi.",
+    "variations": [
+      "figurë tredimensionale",
+      "figura tredimensionale",
+      "figurave tredimensionale"
+    ],
+    "emoji": "🧊📦"
+  },
+  "fluturim": {
+    "word": "fluturim",
+    "definition": "Udhëtim me aeroplan nga një vend në një vend tjetër.",
+    "variations": [
+      "fluturim",
+      "fluturime",
+      "fluturimi",
+      "fluturimet"
+    ],
+    "emoji": "✈️🌍"
+  },
+  "fond": {
+    "word": "fond",
+    "definition": "Sasi parash e mbledhur për një qëllim të caktuar.",
+    "variations": [
+      "fond",
+      "fondi",
+      "fonde"
+    ],
+    "emoji": "💰🏦"
+  },
+  "formë e zgjeruar": {
+    "word": "formë e zgjeruar",
+    "definition": "Mënyrë shkrimi e numrit si shumë e vendvlerave të tij, p.sh. 30 000 + 200 + 20 + 1.",
+    "variations": [
+      "forma e zgjeruar",
+      "formën e zgjeruar"
+    ],
+    "emoji": "➕🧩🔢"
+  },
+  "formë eksponenciale": {
+    "word": "formë eksponenciale",
+    "definition": "Mënyrë e shkrimit të një numri me bazë dhe eksponent, si p.sh. 5².",
+    "variations": [
+      "formë eksponenciale",
+      "forma eksponenciale"
+    ],
+    "emoji": "🔢⬆️"
+  },
+  "formë standarde": {
+    "word": "formë standarde",
+    "definition": "Mënyra e zakonshme e shkrimit të një numri me shifra.",
+    "variations": [
+      "forma standarde",
+      "formën standarde"
+    ],
+    "emoji": "📝🔢"
+  },
+  "formulë": {
+    "word": "formulë",
+    "definition": "Mënyrë e shkurtër me simbole për të bërë një llogaritje.",
+    "variations": [
+      "formulë",
+      "formula",
+      "formulat"
+    ],
+    "emoji": "🧮✍️"
+  },
+  "fotografi": {
+    "word": "fotografi",
+    "definition": "Pamje e ruajtur në letër ose në pajisje, që tregon një njeri, send ose vend.",
+    "variations": [
+      "fotografi",
+      "fotografi e",
+      "fotografitë"
+    ],
+    "emoji": "📷🖼️"
+  },
+  "funksion": {
+    "word": "funksion",
+    "definition": "Rregull që çdo elementi të një bashkësie i lidh vetëm një element në bashkësinë tjetër.",
+    "variations": [
+      "funksion",
+      "funksioni",
+      "funksione",
+      "funksionin"
+    ],
+    "emoji": "📈🔁"
+  },
+  "fuqi": {
+    "word": "fuqi",
+    "definition": "Mënyrë për të treguar se një numër shumëzohet disa herë me veten.",
+    "variations": [
+      "fuqi",
+      "fuqia",
+      "fuqitë"
+    ],
+    "emoji": "🔢⬆️"
+  },
+  "gjasa": {
+    "word": "gjasa",
+    "definition": "Një fjalë tjetër për mundësi; tregon sa e mundshme është një ngjarje.",
+    "variations": [
+      "gjasa",
+      "gjasat"
+    ],
+    "emoji": "🎲📏"
+  },
+  "gjashtëshifror": {
+    "word": "gjashtëshifror",
+    "definition": "Numër që ka gjashtë shifra.",
+    "variations": [
+      "gjashtëshifror",
+      "gjashtëshifrore",
+      "numrin gjashtëshifror"
+    ],
+    "emoji": "🔢6️⃣"
+  },
+  "gjatësi": {
+    "word": "gjatësi",
+    "definition": "Masa që tregon sa i gjatë është një objekt ose një brinjë.",
+    "variations": [
+      "gjatësi",
+      "gjatësia",
+      "gjatësitë"
+    ],
+    "emoji": "📏↔️"
+  },
+  "gjeometri": {
+    "word": "gjeometri",
+    "definition": "Degë e matematikës që studion pikat, vijat, rrafshet, figurat dhe marrëdhëniet mes tyre.",
+    "variations": [
+      "gjeometri",
+      "gjeometria",
+      "gjeometrisë"
+    ],
+    "emoji": "📐📏"
+  },
+  "gjysmëdrejtëz": {
+    "word": "gjysmëdrejtëz",
+    "definition": "Vijë e drejtë që ka fillim në një anë dhe vazhdon pa fund në anën tjetër.",
+    "variations": [
+      "gjysmëdrejtëz",
+      "gjysmëdrejtëza",
+      "gjysmëdrejtëzës",
+      "gjysmëdrejtëzat"
+    ],
+    "emoji": "➡️📏"
+  },
+  "gjysmëdrejtëzë": {
+    "word": "gjysmëdrejtëzë",
+    "definition": "Pjesë e drejtëzës që fillon në një pikë dhe vazhdon pafund në një drejtim.",
+    "variations": [
+      "gjysmëdrejtëza",
+      "gjysmëdrejtëzat"
+    ],
+    "emoji": "➡️📏"
+  },
+  "gjysmërrathë": {
+    "word": "gjysmërrathë",
+    "definition": "Dy pjesë të barabarta që formohen kur rrethi ndahet me diametër.",
+    "variations": [
+      "gjysmërrathë",
+      "gjysmërrathët",
+      "gjysmërrathu"
+    ],
+    "emoji": "◐⭕"
+  },
+  "grafik": {
+    "word": "grafik",
+    "definition": "Paraqitje me vija, pika ose figura për të treguar të dhëna ose lidhje.",
+    "variations": [
+      "grafik",
+      "grafiku",
+      "grafike",
+      "grafikun"
+    ],
+    "emoji": "📉📊"
+  },
+  "gram": {
+    "word": "gram",
+    "definition": "Njësi matëse e peshës më e vogël se kilogrami. 1000 gramë bëjnë 1 kilogram.",
+    "variations": [
+      "gram",
+      "gramë",
+      "grami",
+      "g"
+    ],
+    "emoji": "⚖️🧮"
+  },
+  "grumbullim": {
+    "word": "grumbullim",
+    "definition": "Mbledhja e gjërave ose e parave në një vend.",
+    "variations": [
+      "grumbullim",
+      "grumbullimi",
+      "grumbullimin"
+    ],
+    "emoji": "📦💰"
+  },
+  "grumbulloj": {
+    "word": "grumbulloj",
+    "definition": "Të mbledhësh ose të bësh bashkë gjëra a vlera.",
+    "variations": [
+      "grumbulloj",
+      "grumbulluan",
+      "grumbulluara"
+    ],
+    "emoji": "📚➕"
+  },
+  "guaskë": {
+    "word": "guaskë",
+    "definition": "Mbulesa e fortë e disa kafshëve të detit; shpesh mblidhet në bregdet.",
+    "variations": [
+      "guaskë",
+      "guaska",
+      "guaskat"
+    ],
+    "emoji": "🐚🌊"
+  },
+  "hektar": {
+    "word": "hektar",
+    "definition": "Njësi për matjen e sipërfaqeve të mëdha të tokës. Një hektar është 10 000 metra katrorë.",
+    "variations": [
+      "hektar",
+      "hektari",
+      "ha"
+    ],
+    "emoji": "🌳🌾🗺️"
+  },
+  "hektogram": {
+    "word": "hektogram",
+    "definition": "Njësi më e vogël se kilogrami për matjen e masës.",
+    "variations": [
+      "hektogram",
+      "hektogrami",
+      "hektogramë",
+      "hg"
+    ],
+    "emoji": "⚖️🥕"
+  },
+  "hektolitër": {
+    "word": "hektolitër",
+    "definition": "Njësi e madhe për matjen e lëngjeve.",
+    "variations": [
+      "hektolitër",
+      "hektolitra",
+      "hl"
+    ],
+    "emoji": "🚰💦"
+  },
+  "hektometër katror": {
+    "word": "hektometër katror",
+    "definition": "Njësi e madhe për matjen e sipërfaqes.",
+    "variations": [
+      "hektometër katror",
+      "hektometra katror",
+      "hm²"
+    ],
+    "emoji": "🟫📐"
+  },
+  "herës": {
+    "word": "herës",
+    "definition": "Rezultati që del nga pjesëtimi i një numri me një numër tjetër.",
+    "variations": [
+      "herës",
+      "herësi",
+      "herësi"
+    ],
+    "emoji": "➗✅"
+  },
+  "hijezuar": {
+    "word": "hijezuar",
+    "definition": "Pjesë e figurës që është ngjyrosur ose theksuar për të treguar një sasi.",
+    "variations": [
+      "hijezuara",
+      "hijezuar",
+      "ngjyrosur"
+    ],
+    "emoji": "🖍️⬛"
+  },
+  "huazim": {
+    "word": "huazim",
+    "definition": "Marrje e përkohshme e një libri ose sendi për ta kthyer më vonë.",
+    "variations": [
+      "huazim",
+      "huazohen",
+      "huazimin"
+    ],
+    "emoji": "📚↩️"
+  },
+  "hulumtim": {
+    "word": "hulumtim",
+    "definition": "Kërkim i bërë për të mësuar më shumë rreth një teme.",
+    "variations": [
+      "hulumtime",
+      "hulumtuar",
+      "hulumtimin"
+    ],
+    "emoji": "🔎📚"
+  },
+  "hulumtoj": {
+    "word": "hulumtoj",
+    "definition": "Kërkoj informacion për të mësuar më shumë rreth një teme.",
+    "variations": [
+      "hulumtoj",
+      "hulumtuar",
+      "hulumtim",
+      "hulumtojmë"
+    ],
+    "emoji": "🔍📚"
+  },
+  "i pjesëtueshëm": {
+    "word": "i pjesëtueshëm",
+    "definition": "Numri që ndahet me një numër tjetër në veprimin e pjesëtimit.",
+    "variations": [
+      "i pjesëtueshëm",
+      "i pjesëtueshmi"
+    ],
+    "emoji": "🔢➗"
+  },
+  "i pjesëtueshmi": {
+    "word": "i pjesëtueshmi",
+    "definition": "Numri që pjesëtohet me një numër tjetër.",
+    "variations": [
+      "i pjesëtueshmi",
+      "pjesëtueshmi",
+      "të pjesëtueshmit"
+    ],
+    "emoji": "🔢➗"
+  },
+  "i zbritshmi": {
+    "word": "i zbritshmi",
+    "definition": "Numri prej të cilit zbritet një numër tjetër.",
+    "variations": [
+      "i zbritshmi",
+      "zbritshmi",
+      "të zbritshmit"
+    ],
+    "emoji": "🔢➖"
+  },
+  "identitet": {
+    "word": "identitet",
+    "definition": "Veti ku zeroja në mbledhje dhe numri një në shumëzim nuk e ndryshojnë numrin.",
+    "variations": [
+      "identitet",
+      "identiteti",
+      "vetia e identitetit"
+    ],
+    "emoji": "0️⃣1️⃣🔢"
+  },
+  "indeks": {
+    "word": "indeks",
+    "definition": "Emër tjetër për eksponentin te numrat në fuqi.",
+    "variations": [
+      "indeks",
+      "indeksi",
+      "indeksit"
+    ],
+    "emoji": "🔢🏷️"
+  },
+  "inekuacion": {
+    "word": "inekuacion",
+    "definition": "Shprehje matematike ku dy numra ose shprehje krahasohen me shenja si > ose <.",
+    "variations": [
+      "inekuacion",
+      "inekuacione",
+      "inekuacionet"
+    ],
+    "emoji": "📐➕➖"
+  },
+  "infermier": {
+    "word": "infermier",
+    "definition": "Punonjës shëndetësor që kujdeset për pacientët.",
+    "variations": [
+      "infermier",
+      "infermierë",
+      "infermiere",
+      "infermierët",
+      "infermieret"
+    ],
+    "emoji": "👩‍⚕️🏥"
+  },
+  "interpretim": {
+    "word": "interpretim",
+    "definition": "Shpjegimi i kuptimit të diçkaje, për shembull çfarë tregojnë të dhënat.",
+    "variations": [
+      "interpretim",
+      "interpretime",
+      "interpretoj",
+      "interpretohen"
+    ],
+    "emoji": "🧠📊"
+  },
+  "intervistë": {
+    "word": "intervistë",
+    "definition": "Mënyrë për mbledhjen e të dhënave duke u bërë pyetje personave të zgjedhur.",
+    "variations": [
+      "intervista",
+      "intervistë me",
+      "interviston"
+    ],
+    "emoji": "🎤🗣️"
+  },
+  "izolim i të panjohurës": {
+    "word": "izolim i të panjohurës",
+    "definition": "Mënyrë zgjidhjeje ku e lëmë të panjohurën vetëm në njërën anë.",
+    "variations": [
+      "izolim i të panjohurës",
+      "izoluar të panjohurën",
+      "izolojmë të panjohurën"
+    ],
+    "emoji": "🎯❓"
+  },
+  "javë": {
+    "word": "javë",
+    "definition": "Kohë prej 7 ditësh.",
+    "variations": [
+      "javë",
+      "java",
+      "javët"
+    ],
+    "emoji": "📆7️⃣"
+  },
+  "jobarazi": {
+    "word": "jobarazi",
+    "definition": "Fjali matematike ku dy anët nuk janë domosdoshmërisht të barabarta dhe krahasohen me shenja si < ose >.",
+    "variations": [
+      "jobarazi",
+      "jobarazia",
+      "jobarazitë"
+    ],
+    "emoji": "<>⚖️"
+  },
+  "jokolinear": {
+    "word": "jokolinear",
+    "definition": "Thuhet për pika që nuk ndodhen në të njëjtën drejtëz.",
+    "variations": [
+      "jokolinear",
+      "jokolineare",
+      "jokolinearë"
+    ],
+    "emoji": "📍↗️"
+  },
+  "jokoplanar": {
+    "word": "jokoplanar",
+    "definition": "Thuhet për pika që nuk ndodhen në të njëjtin rrafsh.",
+    "variations": [
+      "jokoplanar",
+      "jokoplanare",
+      "jokoplanarë"
+    ],
+    "emoji": "📍🌐"
+  },
+  "kartëmonedhë": {
+    "word": "kartëmonedhë",
+    "definition": "Fletë parash prej letre ose materiali të ngjashëm.",
+    "variations": [
+      "kartëmonedhë",
+      "kartëmonedha",
+      "kartëmonedhat"
+    ],
+    "emoji": "💶💵"
+  },
+  "kat": {
+    "word": "kat",
+    "definition": "Secili nivel i një ndërtese shumëkatëshe.",
+    "variations": [
+      "kat",
+      "kate",
+      "kati",
+      "katet"
+    ],
+    "emoji": "🏢⬆️"
+  },
+  "katërkëndësh": {
+    "word": "katërkëndësh",
+    "definition": "Shumëkëndësh që ka 4 brinjë dhe 4 kënde.",
+    "variations": [
+      "katërkëndëshi",
+      "katërkëndësha",
+      "katërkëndëshat"
+    ],
+    "emoji": "⬛📐"
+  },
+  "katror": {
+    "word": "katror",
+    "definition": "Fuqi e dytë e një numri; do të thotë numri është shumëzuar me vetveten dy herë.",
+    "variations": [
+      "katror",
+      "katrori",
+      "katrorë"
+    ],
+    "emoji": "◼️2️⃣"
+  },
+  "kavanoz": {
+    "word": "kavanoz",
+    "definition": "Enë prej qelqi ku mund të ruhen sende ose ushqime.",
+    "variations": [
+      "kavanoz",
+      "kavanoza",
+      "kavanozë"
+    ],
+    "emoji": "🫙📦"
+  },
+  "kënd": {
+    "word": "kënd",
+    "definition": "Hapësira që formohet kur takohen dy vija ose dy brinjë.",
+    "variations": [
+      "kënde",
+      "këndet",
+      "këndi"
+    ],
+    "emoji": "📐∠"
+  },
+  "kënd i drejtë": {
+    "word": "kënd i drejtë",
+    "definition": "Kënd që ka madhësinë 90 gradë.",
+    "variations": [
+      "kënd i drejtë",
+      "këndi i drejtë",
+      "këndet e drejta"
+    ],
+    "emoji": "📐90°"
+  },
+  "kënd i gjerë": {
+    "word": "kënd i gjerë",
+    "definition": "Kënd që është më i madh se 90°.",
+    "variations": [
+      "këndi i gjerë",
+      "kënde të gjera"
+    ],
+    "emoji": "📐↗️"
+  },
+  "kënd i ngushtë": {
+    "word": "kënd i ngushtë",
+    "definition": "Kënd që është më i vogël se 90°.",
+    "variations": [
+      "këndi i ngushtë",
+      "kënde të ngushta"
+    ],
+    "emoji": "📐↘️"
+  },
+  "kënd i plotë": {
+    "word": "kënd i plotë",
+    "definition": "Kënd që është 360°, pra një rrotullim i plotë.",
+    "variations": [
+      "këndi i plotë",
+      "kënde të plota"
+    ],
+    "emoji": "🔄📐"
+  },
+  "kënd i shtrirë": {
+    "word": "kënd i shtrirë",
+    "definition": "Kënd që është 180° dhe duket si vijë e drejtë.",
+    "variations": [
+      "këndi i shtrirë",
+      "kënde të shtrira"
+    ],
+    "emoji": "📏➡️"
+  },
+  "kënddrejtë": {
+    "word": "kënddrejtë",
+    "definition": "Që ka një kënd 90 gradë.",
+    "variations": [
+      "kënddrejtë",
+      "trekëndëshi kënddrejtë"
+    ],
+    "emoji": "📐🔺"
+  },
+  "këndgjerë": {
+    "word": "këndgjerë",
+    "definition": "Kënd që është më i madh se 90 gradë.",
+    "variations": [
+      "trekëndësh këndgjerë",
+      "kënd i gjerë",
+      "këndgjerë"
+    ],
+    "emoji": "📐↗️"
+  },
+  "këndmatës": {
+    "word": "këndmatës",
+    "definition": "Mjet që përdoret për të matur madhësinë e këndeve në shkallë.",
+    "variations": [
+      "këndmatësi",
+      "këndmatësin",
+      "këndmatësit"
+    ],
+    "emoji": "📏📐"
+  },
+  "këndngushtë": {
+    "word": "këndngushtë",
+    "definition": "Kënd që është më i vogël se 90 gradë.",
+    "variations": [
+      "trekëndësh këndngushtë",
+      "kënd i ngushtë",
+      "këndngushtë"
+    ],
+    "emoji": "📐📏"
+  },
+  "kilogram": {
+    "word": "kilogram",
+    "definition": "Njësi matëse që përdoret për të matur peshën e trupave ose sendeve.",
+    "variations": [
+      "kilogram",
+      "kilograma",
+      "kilogramin",
+      "kg"
+    ],
+    "emoji": "⚖️📦"
+  },
+  "kilolitër": {
+    "word": "kilolitër",
+    "definition": "Njësi shumë e madhe për matjen e lëngjeve.",
+    "variations": [
+      "kilolitër",
+      "kilolitra",
+      "kl"
+    ],
+    "emoji": "🚿🪣"
+  },
+  "kilometër": {
+    "word": "kilometër",
+    "definition": "Njësi e madhe për matjen e largësive. 1000 metra bëjnë 1 kilometër.",
+    "variations": [
+      "kilometër",
+      "kilometri",
+      "kilometra",
+      "kilometrat"
+    ],
+    "emoji": "🛣️📏"
+  },
+  "kilometër katror": {
+    "word": "kilometër katror",
+    "definition": "Njësi shumë e madhe për matjen e sipërfaqeve të mëdha, si tokat ose zonat.",
+    "variations": [
+      "kilometër katror",
+      "kilometra katror",
+      "km²"
+    ],
+    "emoji": "🗺️⬜"
+  },
+  "klasa e mijësheve": {
+    "word": "klasa e mijësheve",
+    "definition": "Grupi i vendeve që përfshin mijëshe, dhjetëmijëshe dhe qindmijëshe.",
+    "variations": [
+      "klasa e mijësheve",
+      "klasën e mijësheve"
+    ],
+    "emoji": "1️⃣0️⃣0️⃣0️⃣🔢"
+  },
+  "klasa e njësheve": {
+    "word": "klasa e njësheve",
+    "definition": "Grupi i vendeve të para të numrit: njëshe, dhjetëshe dhe qindëshe.",
+    "variations": [
+      "klasa e njësheve",
+      "klasën e njësheve"
+    ],
+    "emoji": "1️⃣🔢"
+  },
+  "klasë": {
+    "word": "klasë",
+    "definition": "Grup vendesh në numër, si klasa e njësheve ose klasa e mijësheve.",
+    "variations": [
+      "klasa",
+      "klasat",
+      "klasës"
+    ],
+    "emoji": "🧩🔢"
+  },
+  "klasifikim": {
+    "word": "klasifikim",
+    "definition": "Vendosje e gjërave në grupe sipas ngjashmërive të tyre.",
+    "variations": [
+      "klasifikimi",
+      "klasifikohen",
+      "klasifikuar"
+    ],
+    "emoji": "🗂️📚"
+  },
+  "kllapa": {
+    "word": "kllapa",
+    "definition": "Shenjë që përdoret për të treguar se cilat veprime duhet të kryhen së pari në një detyrë.",
+    "variations": [
+      "kllapa",
+      "kllapat"
+    ],
+    "emoji": "()🧮"
+  },
+  "kllapa gjarpërore": {
+    "word": "kllapa gjarpërore",
+    "definition": "Shenjat { } që përdoren për të shkruar elementet e një bashkësie.",
+    "variations": [
+      "kllapa gjarpërore",
+      "kllapave gjarpërore"
+    ],
+    "emoji": "{}✍️"
+  },
+  "kohë": {
+    "word": "kohë",
+    "definition": "Ajo që mat sa zgjat një veprim ose kur ndodh diçka.",
+    "variations": [
+      "kohë",
+      "koha",
+      "kohës"
+    ],
+    "emoji": "⏰🕒"
+  },
+  "kohëzgjatje": {
+    "word": "kohëzgjatje",
+    "definition": "Sa kohë zgjat një veprim ose ngjarje.",
+    "variations": [
+      "kohëzgjatje",
+      "kohëzgjatja",
+      "kohëzgjatjen"
+    ],
+    "emoji": "⏳🕰️"
+  },
+  "koleksion": {
+    "word": "koleksion",
+    "definition": "Grup sendesh të ngjashme që dikush i mbledh dhe i ruan bashkë.",
+    "variations": [
+      "koleksion",
+      "koleksione",
+      "koleksionet"
+    ],
+    "emoji": "📚🗂️"
+  },
+  "kolinear": {
+    "word": "kolinear",
+    "definition": "Thuhet për pika që ndodhen në të njëjtën drejtëz.",
+    "variations": [
+      "kolinear",
+      "kolineare",
+      "kolinearë"
+    ],
+    "emoji": "📍📏"
+  },
+  "kombinim": {
+    "word": "kombinim",
+    "definition": "Bashkim i dy ose më shumë pjesëve për të formuar diçka të re.",
+    "variations": [
+      "kombinime",
+      "kombinimi",
+      "kombinimeve"
+    ],
+    "emoji": "🧩➕"
+  },
+  "kompas": {
+    "word": "kompas",
+    "definition": "Mjet që përdoret për të vizatuar ose konstruktuar rrethe.",
+    "variations": [
+      "kompasi",
+      "kompasin"
+    ],
+    "emoji": "🧭✏️⭕"
+  },
+  "komutative": {
+    "word": "komutative",
+    "definition": "Veti që tregon se kur u ndërrohet vendi numrave në mbledhje ose shumëzim, rezultati mbetet i njëjtë.",
+    "variations": [
+      "komutative",
+      "vetia komutative"
+    ],
+    "emoji": "🔄➕✖️"
+  },
+  "kon": {
+    "word": "kon",
+    "definition": "Trup gjeometrik me bazë rrethore dhe një majë ku takohen anët.",
+    "variations": [
+      "koni",
+      "kone",
+      "konit"
+    ],
+    "emoji": "🍦🔺"
+  },
+  "konstruktim": {
+    "word": "konstruktim",
+    "definition": "Vizatim i saktë i figurave gjeometrike duke përdorur mjete si vizorja dhe kompasi.",
+    "variations": [
+      "konstruktimi",
+      "konstruktoj",
+      "konstruktuar"
+    ],
+    "emoji": "📐✏️"
+  },
+  "kontratë": {
+    "word": "kontratë",
+    "definition": "Marrëveshje e shkruar mes palëve.",
+    "variations": [
+      "kontratë",
+      "kontratë",
+      "kontratën"
+    ],
+    "emoji": "📄✍️"
+  },
+  "konvikt": {
+    "word": "konvikt",
+    "definition": "Ndërtesë ku banojnë nxënës ose studentë gjatë shkollimit.",
+    "variations": [
+      "konvikt",
+      "konvikti",
+      "konvikte"
+    ],
+    "emoji": "🏫🛏️"
+  },
+  "koordinatë": {
+    "word": "koordinatë",
+    "definition": "Numër ose çift numrash që tregon vendin e një pike në rrjet.",
+    "variations": [
+      "koordinatë",
+      "koordinata",
+      "koordinatat",
+      "koordinatave"
+    ],
+    "emoji": "📍📐"
+  },
+  "koplanar": {
+    "word": "koplanar",
+    "definition": "Thuhet për pika që ndodhen në të njëjtin rrafsh.",
+    "variations": [
+      "koplanar",
+      "koplanare",
+      "koplanarë"
+    ],
+    "emoji": "⬜📍"
+  },
+  "kopsht zoologjik": {
+    "word": "kopsht zoologjik",
+    "definition": "Vend ku mbahen dhe kujdesen kafshë të ndryshme që njerëzit t’i shohin.",
+    "variations": [
+      "kopsht zoologjik",
+      "kopshti zoologjik",
+      "kopshte zoologjike"
+    ],
+    "emoji": "🦁🐼🏞️"
+  },
+  "kordë": {
+    "word": "kordë",
+    "definition": "Segment që lidh dy pika të rrethit.",
+    "variations": [
+      "korda",
+      "kordë e rrethit",
+      "kordat"
+    ],
+    "emoji": "📏⭕"
+  },
+  "krahasim": {
+    "word": "krahasim",
+    "definition": "Vendosja e dy ose më shumë numrave përballë njëri-tjetrit për të parë cili është më i madh, më i vogël ose i barabartë.",
+    "variations": [
+      "krahasim",
+      "krahasimi",
+      "krahasime",
+      "krahasimet",
+      "krahasuar"
+    ],
+    "emoji": "🔍📊"
+  },
+  "krahasim i thyesave": {
+    "word": "krahasim i thyesave",
+    "definition": "Vendosja se cila thyesë është më e madhe, më e vogël ose e barabartë me një tjetër.",
+    "variations": [
+      "krahasimi i thyesave",
+      "krahasojmë",
+      "krahasuar"
+    ],
+    "emoji": "⚖️🔢"
+  },
+  "krahasoj": {
+    "word": "krahasoj",
+    "definition": "Shikoj dallimet ose ngjashmëritë midis dy gjërave.",
+    "variations": [
+      "krahasoj",
+      "krahason",
+      "krahasuar",
+      "krahasim"
+    ],
+    "emoji": "⚖️🔍"
+  },
+  "kub": {
+    "word": "kub",
+    "definition": "Fuqi e tretë e një numri; do të thotë numri është shumëzuar me vetveten tri herë.",
+    "variations": [
+      "kub",
+      "kubi"
+    ],
+    "emoji": "🧊3️⃣"
+  },
+  "kuboid": {
+    "word": "kuboid",
+    "definition": "Trup gjeometrik me 6 faqe drejtkëndëshe, 8 kulme dhe 12 brinjë.",
+    "variations": [
+      "kuboidi",
+      "kuboidë",
+      "kuboidit"
+    ],
+    "emoji": "📦⬛"
+  },
+  "kuintal": {
+    "word": "kuintal",
+    "definition": "Njësi e madhe për matjen e masës.",
+    "variations": [
+      "kuintal",
+      "kuintali",
+      "kv"
+    ],
+    "emoji": "🚜⚖️"
+  },
+  "kulm": {
+    "word": "kulm",
+    "definition": "Pika ku bashkohen dy brinjë të një figure.",
+    "variations": [
+      "kulme",
+      "kulmi",
+      "kulmet"
+    ],
+    "emoji": "📍📐"
+  },
+  "kusur": {
+    "word": "kusur",
+    "definition": "Paratë që kthehen mbrapsht pasi paguan më shumë se çmimi.",
+    "variations": [
+      "kusur",
+      "kusurin"
+    ],
+    "emoji": "↩️💰"
+  },
+  "lartësi": {
+    "word": "lartësi",
+    "definition": "Largësia nga baza deri në pjesën më të lartë të figurës.",
+    "variations": [
+      "lartësi",
+      "lartësia",
+      "lartësinë"
+    ],
+    "emoji": "📏↕️"
+  },
+  "leximi i numrave": {
+    "word": "leximi i numrave",
+    "definition": "Thënia me fjalë e një numri të shkruar me shifra.",
+    "variations": [
+      "leximi i numrave",
+      "lexim i numrave",
+      "lexo numrin"
+    ],
+    "emoji": "🗣️🔢"
+  },
+  "litër": {
+    "word": "litër",
+    "definition": "Njësi matëse që përdoret për të matur sasinë e lëngjeve.",
+    "variations": [
+      "litër",
+      "litra",
+      "litrin",
+      "litrare"
+    ],
+    "emoji": "🥛📏"
+  },
+  "lulishte": {
+    "word": "lulishte",
+    "definition": "Vend ku rriten lule ose bimë të tjera.",
+    "variations": [
+      "lulishte",
+      "lulishtes",
+      "lulishten"
+    ],
+    "emoji": "🌸🌼🏡"
+  },
+  "madhësi": {
+    "word": "madhësi",
+    "definition": "Sasi ose vlerë që mund të matet ose të llogaritet.",
+    "variations": [
+      "madhësi",
+      "madhësia",
+      "madhësisë",
+      "madhësive"
+    ],
+    "emoji": "📏🔢"
+  },
+  "maksimum": {
+    "word": "maksimum",
+    "definition": "Sasia më e madhe e mundshme.",
+    "variations": [
+      "maksimum",
+      "maksimumi"
+    ],
+    "emoji": "⬆️🔝"
+  },
+  "mallra": {
+    "word": "mallra",
+    "definition": "Sende ose produkte që transportohen ose shiten.",
+    "variations": [
+      "mallra",
+      "mallrat"
+    ],
+    "emoji": "📦🚚"
+  },
+  "maratonë": {
+    "word": "maratonë",
+    "definition": "Garë shumë e gjatë vrapimi.",
+    "variations": [
+      "maratonë",
+      "maratona",
+      "maratonën"
+    ],
+    "emoji": "🏃⏱️"
+  },
+  "marrëdhënie": {
+    "word": "marrëdhënie",
+    "definition": "Lidhja ose raporti mes dy ose më shumë objekteve matematike.",
+    "variations": [
+      "marrëdhënie",
+      "marrëdhënia",
+      "marrëdhëniet"
+    ],
+    "emoji": "🔗📘"
+  },
+  "masë": {
+    "word": "masë",
+    "definition": "Tregon sa i rëndë është një objekt.",
+    "variations": [
+      "masë",
+      "masa",
+      "masës"
+    ],
+    "emoji": "⚖️📦"
+  },
+  "matje jostandarde": {
+    "word": "matje jostandarde",
+    "definition": "Matje e bërë me mënyra jo të zakonshme, si hapa ose pëllëmbë.",
+    "variations": [
+      "matje jostandarde",
+      "matja jostandarde"
+    ],
+    "emoji": "👣✋"
+  },
+  "matje standarde": {
+    "word": "matje standarde",
+    "definition": "Matje e bërë me njësi të njohura dhe të pranuara, si metër ose centimetër.",
+    "variations": [
+      "matje standarde",
+      "matja standarde"
+    ],
+    "emoji": "📏✅"
+  },
+  "mbetje": {
+    "word": "mbetje",
+    "definition": "Ajo që mbetet pasi bëjmë pjesëtimin, kur numrat nuk ndahen tamam.",
+    "variations": [
+      "mbetje",
+      "mbetja",
+      "mbetjeje"
+    ],
+    "emoji": "➗📌"
+  },
+  "mbledhës": {
+    "word": "mbledhës",
+    "definition": "Numër që përdoret në mbledhje për të formuar shumën.",
+    "variations": [
+      "mbledhës",
+      "mbledhorët",
+      "mbledhësit"
+    ],
+    "emoji": "➕🔢"
+  },
+  "mbledhja": {
+    "word": "mbledhja",
+    "definition": "Veprimi me të cilin bashkojmë dy ose më shumë numra për të gjetur sa bëjnë gjithsej.",
+    "variations": [
+      "mbledhje",
+      "mbledhja",
+      "mbledhjes"
+    ],
+    "emoji": "➕🔢"
+  },
+  "mbledhja e të dhënave": {
+    "word": "mbledhja e të dhënave",
+    "definition": "Procesi i grumbullimit të informatave për t’i studiuar më pas.",
+    "variations": [
+      "mbledhje e të dhënave",
+      "mbledhjen e të dhënave",
+      "mbledhur të dhënat"
+    ],
+    "emoji": "📝📥"
+  },
+  "mbledhje": {
+    "word": "mbledhje",
+    "definition": "Veprimi me të cilin bashkojmë dy ose më shumë numra për të gjetur shumën.",
+    "variations": [
+      "mbledhje",
+      "mbledhja",
+      "mbledhjes"
+    ],
+    "emoji": "➕🔢"
+  },
+  "mbledhje e thyesave": {
+    "word": "mbledhje e thyesave",
+    "definition": "Veprimi i shtimit të dy ose më shumë thyesave për të gjetur shumën.",
+    "variations": [
+      "mbledhja e thyesave",
+      "mbledhjen"
+    ],
+    "emoji": "➕➗"
+  },
+  "mbledhor": {
+    "word": "mbledhor",
+    "definition": "Secili numër që merr pjesë në një mbledhje.",
+    "variations": [
+      "mbledhor",
+      "mbledhorë",
+      "mbledhorët"
+    ],
+    "emoji": "🔢➕"
+  },
+  "më e madhe ose e barabartë": {
+    "word": "më e madhe ose e barabartë",
+    "definition": "Shenjë që tregon se një numër është ose më i madh, ose i barabartë me tjetrin.",
+    "variations": [
+      "më e madhe ose e barabartë",
+      "≥"
+    ],
+    "emoji": "⬆️🟰"
+  },
+  "më e vogël ose e barabartë": {
+    "word": "më e vogël ose e barabartë",
+    "definition": "Shenjë që tregon se një numër është ose më i vogël, ose i barabartë me tjetrin.",
+    "variations": [
+      "më e vogël ose e barabartë",
+      "≤"
+    ],
+    "emoji": "⬇️🟰"
+  },
+  "më i madh": {
+    "word": "më i madh",
+    "definition": "Tregon numrin që ka vlerë më të madhe se një numër tjetër.",
+    "variations": [
+      "më i madh",
+      "më e madhe",
+      "më të mëdhenj"
+    ],
+    "emoji": "⬆️🔢"
+  },
+  "më i vogël": {
+    "word": "më i vogël",
+    "definition": "Tregon numrin që ka vlerë më të vogël se një numër tjetër.",
+    "variations": [
+      "më i vogël",
+      "më e vogël",
+      "më të vegjël"
+    ],
+    "emoji": "⬇️🔢"
+  },
+  "mesatarisht": {
+    "word": "mesatarisht",
+    "definition": "Në mënyrë të përafërt sipas mesatares.",
+    "variations": [
+      "mesatarisht",
+      "mesatar",
+      "mesatare"
+    ],
+    "emoji": "📊⚖️"
+  },
+  "metër": {
+    "word": "metër",
+    "definition": "Njësia themelore për matjen e gjatësisë.",
+    "variations": [
+      "metër",
+      "metri",
+      "metra",
+      "metrave"
+    ],
+    "emoji": "📏🟦"
+  },
+  "metër katror": {
+    "word": "metër katror",
+    "definition": "Njësi matëse për sipërfaqen.",
+    "variations": [
+      "metër katror",
+      "metra katrorë",
+      "m²"
+    ],
+    "emoji": "📏⬛"
+  },
+  "metër kub": {
+    "word": "metër kub",
+    "definition": "Njësi për matjen e vëllimit. Është vëllimi i një kubi me brinjë 1 metër.",
+    "variations": [
+      "metër kub",
+      "metra kub",
+      "m³"
+    ],
+    "emoji": "🧊📏"
+  },
+  "mijëshe": {
+    "word": "mijëshe",
+    "definition": "Grup prej një mijë njësish ose vendi i mijësheve në numër.",
+    "variations": [
+      "mijëshet",
+      "mijëshes"
+    ],
+    "emoji": "1️⃣0️⃣0️⃣0️⃣🔢"
+  },
+  "miliard": {
+    "word": "miliard",
+    "definition": "Një numër shumë i madh: 1 000 000 000.",
+    "variations": [
+      "miliard",
+      "miliarda",
+      "miliardave"
+    ],
+    "emoji": "🌍🔢"
+  },
+  "mililitër": {
+    "word": "mililitër",
+    "definition": "Njësi shumë e vogël matëse për lëngje. 1000 mililitra bëjnë 1 litër.",
+    "variations": [
+      "mililitër",
+      "mililitra",
+      "mililitrat"
+    ],
+    "emoji": "💧🥤"
+  },
+  "milimetër": {
+    "word": "milimetër",
+    "definition": "Njësi shumë e vogël për matjen e gjatësisë. 10 milimetra bëjnë 1 centimetër.",
+    "variations": [
+      "milimetër",
+      "milimetri",
+      "milimetra",
+      "milimetrat"
+    ],
+    "emoji": "📏🔬"
+  },
+  "milimetër katror": {
+    "word": "milimetër katror",
+    "definition": "Njësi shumë e vogël për matjen e sipërfaqes. Është sipërfaqja e një katrori me brinjë 1 milimetër.",
+    "variations": [
+      "milimetër katror",
+      "milimetra katror",
+      "mm²"
+    ],
+    "emoji": "🔹📐"
+  },
+  "milimetër kub": {
+    "word": "milimetër kub",
+    "definition": "Njësi shumë e vogël për matjen e vëllimit.",
+    "variations": [
+      "milimetër kub",
+      "milimetra kub",
+      "mm³"
+    ],
+    "emoji": "🧊🔹"
+  },
+  "milion": {
+    "word": "milion",
+    "definition": "Numri 1 000 000.",
+    "variations": [
+      "milion",
+      "miliona",
+      "milionave"
+    ],
+    "emoji": "1️⃣0️⃣0️⃣0️⃣0️⃣0️⃣0️⃣💰"
+  },
+  "minutë": {
+    "word": "minutë",
+    "definition": "Njësi kohe që ka 60 sekonda.",
+    "variations": [
+      "minutë",
+      "minuta",
+      "minutat"
+    ],
+    "emoji": "🕐6️⃣0️⃣"
+  },
+  "mjek": {
+    "word": "mjek",
+    "definition": "Njeri i trajnuar për të shëruar dhe kujdesur për të sëmurët.",
+    "variations": [
+      "mjek",
+      "mjekë",
+      "mjeku",
+      "mjekët"
+    ],
+    "emoji": "🩺👨‍⚕️"
+  },
+  "mjeshtër": {
+    "word": "mjeshtër",
+    "definition": "Njeri që di ta bëjë një punë shumë mirë.",
+    "variations": [
+      "mjeshtër",
+      "mjeshtri",
+      "mjeshtër i"
+    ],
+    "emoji": "🛠️👏"
+  },
+  "model": {
+    "word": "model",
+    "definition": "Një rend ose paraqitje që përsëritet sipas një rregulle.",
+    "variations": [
+      "model",
+      "modele",
+      "modeli",
+      "modelet"
+    ],
+    "emoji": "🔁🧩"
+  },
+  "modelim": {
+    "word": "modelim",
+    "definition": "Ndërtimi ose krijimi i një forme a figure me materiale të ndryshme.",
+    "variations": [
+      "modelimi",
+      "modeloj",
+      "modelosh"
+    ],
+    "emoji": "✂️🛠️"
+  },
+  "monedhë": {
+    "word": "monedhë",
+    "definition": "Copë metalike parash që përdoret për pagesë ose në ushtrime probabiliteti.",
+    "variations": [
+      "monedhë",
+      "monedha",
+      "monedhëz",
+      "monedhat"
+    ],
+    "emoji": "🪙💰"
+  },
+  "muaj": {
+    "word": "muaj",
+    "definition": "Pjesë e vitit; një vit ka 12 muaj.",
+    "variations": [
+      "muaj",
+      "muaji",
+      "muajt"
+    ],
+    "emoji": "🗓️1️⃣2️⃣"
+  },
+  "mundësi": {
+    "word": "mundësi",
+    "definition": "Shansi që diçka të ndodhë.",
+    "variations": [
+      "mundësi",
+      "mundësia",
+      "mundësitë"
+    ],
+    "emoji": "🎯🤔"
+  },
+  "ndërrim": {
+    "word": "ndërrim",
+    "definition": "Kohë e caktuar kur punonjësi është në punë.",
+    "variations": [
+      "ndërrim",
+      "ndërrime",
+      "ndërrimi",
+      "ndërrimet"
+    ],
+    "emoji": "🕒👷"
+  },
+  "ndryshim": {
+    "word": "ndryshim",
+    "definition": "Rezultati që del kur zbresim një numër nga një numër tjetër.",
+    "variations": [
+      "ndryshim",
+      "ndryshimi",
+      "ndryshimin"
+    ],
+    "emoji": "➖📏"
+  },
+  "ndryshimi": {
+    "word": "ndryshimi",
+    "definition": "Rezultati që del nga zbritja e dy numrave.",
+    "variations": [
+      "ndryshim",
+      "ndryshimi",
+      "ndryshimin"
+    ],
+    "emoji": "➖🟰"
+  },
+  "ndryshore": {
+    "word": "ndryshore",
+    "definition": "Shkronjë që përdoret në vend të një numri që mund të ndryshojë.",
+    "variations": [
+      "ndryshore",
+      "ndryshorja",
+      "ndryshoret"
+    ],
+    "emoji": "🔠🔢"
+  },
+  "nënbashkësi": {
+    "word": "nënbashkësi",
+    "definition": "Bashkësi ku çdo element i saj gjendet edhe në një bashkësi tjetër më të madhe.",
+    "variations": [
+      "nënbashkësi",
+      "nënbashkësia",
+      "nënbashkësi e"
+    ],
+    "emoji": "⊂📦"
+  },
+  "nënfish": {
+    "word": "nënfish",
+    "definition": "Njësi më e vogël se njësia kryesore.",
+    "variations": [
+      "nënfish",
+      "nënfishat",
+      "nënfishi"
+    ],
+    "emoji": "🔽📏"
+  },
+  "ngjarje": {
+    "word": "ngjarje",
+    "definition": "Diçka që ndodh ose mund të ndodhë.",
+    "variations": [
+      "ngjarje",
+      "ngjarja",
+      "ngjarjet"
+    ],
+    "emoji": "✨📍"
+  },
+  "një e gjashta": {
+    "word": "një e gjashta",
+    "definition": "Një pjesë nga gjashtë pjesë të barabarta të një tërësie. Shkruhet 1/6.",
+    "variations": [
+      "1/6",
+      "një e gjashta"
+    ],
+    "emoji": "🧩6️⃣"
+  },
+  "njehso": {
+    "word": "njehso",
+    "definition": "Do të thotë ta llogaritësh dhe ta gjesh rezultatin e një detyre.",
+    "variations": [
+      "njehso",
+      "njehson",
+      "njehsim",
+      "njehsuar"
+    ],
+    "emoji": "🧮✅"
+  },
+  "njëpasnjëshëm": {
+    "word": "njëpasnjëshëm",
+    "definition": "Që vijnë me radhë, pa ndërprerje.",
+    "variations": [
+      "njëpasnjëshëm",
+      "njëpasnjëshme"
+    ],
+    "emoji": "➡️🪜"
+  },
+  "njëshe": {
+    "word": "njëshe",
+    "definition": "Vendi i parë në një numër, që tregon sa njësi ka ai.",
+    "variations": [
+      "njëshet",
+      "njëshes"
+    ],
+    "emoji": "1️⃣🔹"
+  },
+  "njësi": {
+    "word": "njësi",
+    "definition": "Vendi i parë në një numër; tregon sa njësa ka numri.",
+    "variations": [
+      "njësi",
+      "njësia",
+      "njëshet"
+    ],
+    "emoji": "1️⃣🔹"
+  },
+  "njësi matëse": {
+    "word": "njësi matëse",
+    "definition": "Mënyrë e caktuar për të matur diçka, si koha, gjatësia ose pesha.",
+    "variations": [
+      "njësi matëse",
+      "njësia matëse",
+      "njësitë matëse"
+    ],
+    "emoji": "📏⏱️"
+  },
+  "normale": {
+    "word": "normale",
+    "definition": "Dy drejtëza janë normale kur priten dhe formojnë kënd 90 gradë.",
+    "variations": [
+      "normale",
+      "normal",
+      "normalja"
+    ],
+    "emoji": "📐⟂"
+  },
+  "numër çift": {
+    "word": "numër çift",
+    "definition": "Numër që pjesëtohet me 2 pa mbetje.",
+    "variations": [
+      "numra çift",
+      "çift"
+    ],
+    "emoji": "✌️2️⃣"
+  },
+  "numër dhjetor": {
+    "word": "numër dhjetor",
+    "definition": "Numër që ka pjesë të plotë dhe pjesë dhjetore, të ndara me presje.",
+    "variations": [
+      "numër dhjetor",
+      "numra dhjetorë",
+      "numrit dhjetor",
+      "numrave dhjetorë"
+    ],
+    "emoji": "🔢,️⃣"
+  },
+  "numër gjashtëshifror": {
+    "word": "numër gjashtëshifror",
+    "definition": "Numër që ka gjashtë shifra, për shembull 325096.",
+    "variations": [
+      "numër gjashtëshifror",
+      "numra gjashtëshifrorë",
+      "gjashtëshifror"
+    ],
+    "emoji": "🔢6️⃣"
+  },
+  "numër i përzier": {
+    "word": "numër i përzier",
+    "definition": "Numër që ka një numër të plotë dhe një thyesë së bashku, si 1 2/3.",
+    "variations": [
+      "numër i përzier",
+      "numra të përzier"
+    ],
+    "emoji": "🔢🧩"
+  },
+  "numër i plotë": {
+    "word": "numër i plotë",
+    "definition": "Numër pa pjesë thyesore, si 1, 2, 3 ose 24.",
+    "variations": [
+      "numër i plotë",
+      "numra të plotë"
+    ],
+    "emoji": "🔢✅"
+  },
+  "numër katërshifror": {
+    "word": "numër katërshifror",
+    "definition": "Numër që ka katër shifra, për shembull 6021.",
+    "variations": [
+      "numër katërshifror",
+      "numra katërshifrorë",
+      "katërshifror"
+    ],
+    "emoji": "🔢4️⃣"
+  },
+  "numër natyror": {
+    "word": "numër natyror",
+    "definition": "Numër që përdoret për të numëruar, si 1, 2, 3, 4 e me radhë.",
+    "variations": [
+      "numra natyrorë",
+      "numrit natyror",
+      "numrave natyrorë"
+    ],
+    "emoji": "🔢➕"
+  },
+  "numër njëshifror": {
+    "word": "numër njëshifror",
+    "definition": "Numër që ka vetëm një shifër, si 3 ose 8.",
+    "variations": [
+      "numër njëshifror",
+      "numra njëshifrorë"
+    ],
+    "emoji": "1️⃣🔢"
+  },
+  "numër pesëshifror": {
+    "word": "numër pesëshifror",
+    "definition": "Numër që ka pesë shifra, për shembull 12034.",
+    "variations": [
+      "numër pesëshifror",
+      "numra pesëshifrorë",
+      "pesëshifror"
+    ],
+    "emoji": "🔢5️⃣"
+  },
+  "numër tek": {
+    "word": "numër tek",
+    "definition": "Numër që nuk pjesëtohet me 2 pa mbetje.",
+    "variations": [
+      "numra tek",
+      "tek"
+    ],
+    "emoji": "1️⃣3️⃣"
+  },
+  "numërues": {
+    "word": "numërues",
+    "definition": "Numri që shkruhet sipër në një thyesë. Ai tregon sa pjesë merren.",
+    "variations": [
+      "numërues",
+      "numëruesi",
+      "numëruesin",
+      "numëruesit"
+    ],
+    "emoji": "🔝🔢"
+  },
+  "numra çift": {
+    "word": "numra çift",
+    "definition": "Numra që pjesëtohen me 2 pa mbetje, si 2, 4, 6.",
+    "variations": [
+      "numra çift",
+      "numër çift",
+      "çift"
+    ],
+    "emoji": "2️⃣🔢"
+  },
+  "numra rendorë": {
+    "word": "numra rendorë",
+    "definition": "Numra që tregojnë radhën ose pozitën, si i pari, i dyti, i treti.",
+    "variations": [
+      "numra rendorë",
+      "rendor",
+      "rendi"
+    ],
+    "emoji": "🥇🔢"
+  },
+  "numrat romakë": {
+    "word": "numrat romakë",
+    "definition": "Sistem shkrimi i numrave me shkronja si I, V, X, L, C, D dhe M.",
+    "variations": [
+      "numër romak",
+      "numri romak",
+      "numrave romakë"
+    ],
+    "emoji": "🏛️🔠🔢"
+  },
+  "orë": {
+    "word": "orë",
+    "definition": "Njësi kohe që ka 60 minuta.",
+    "variations": [
+      "orë",
+      "ora",
+      "orët"
+    ],
+    "emoji": "🕒⏰"
+  },
+  "pacient": {
+    "word": "pacient",
+    "definition": "Njeri që merr kujdes ose mjekim në spital.",
+    "variations": [
+      "pacient",
+      "pacientë",
+      "pacienti",
+      "pacientët"
+    ],
+    "emoji": "🧑‍🦽🏥"
+  },
+  "para": {
+    "word": "para",
+    "definition": "Mjet që përdoret për të blerë gjëra dhe për të paguar.",
+    "variations": [
+      "para",
+      "paratë"
+    ],
+    "emoji": "💰🛒"
+  },
+  "paraardhës": {
+    "word": "paraardhës",
+    "definition": "Numri që vjen menjëherë para një numri tjetër.",
+    "variations": [
+      "paraardhësi",
+      "paraardhësin",
+      "paraardhësit"
+    ],
+    "emoji": "⬅️🔢"
+  },
+  "paralele": {
+    "word": "paralele",
+    "definition": "Drejtëza që janë gjithmonë në të njëjtën largësi dhe nuk takohen kurrë.",
+    "variations": [
+      "paralele",
+      "paralel",
+      "paralelisht"
+    ],
+    "emoji": "↔️🛤️"
+  },
+  "paralelogram": {
+    "word": "paralelogram",
+    "definition": "Katërkëndësh ku brinjët përballë janë paralele.",
+    "variations": [
+      "paralelogrami",
+      "paralelograme",
+      "paralelogrameve"
+    ],
+    "emoji": "▱📏"
+  },
+  "pasardhës": {
+    "word": "pasardhës",
+    "definition": "Numri që vjen menjëherë pas një numri tjetër.",
+    "variations": [
+      "pasardhësi",
+      "pasardhësin",
+      "pasardhësit"
+    ],
+    "emoji": "➡️🔢"
+  },
+  "pemishte": {
+    "word": "pemishte",
+    "definition": "Vend ku rriten shumë pemë frutore.",
+    "variations": [
+      "pemishte",
+      "pemishtja",
+      "pemishteje"
+    ],
+    "emoji": "🌳🍎"
+  },
+  "përafërsisht": {
+    "word": "përafërsisht",
+    "definition": "Afërsisht, jo saktësisht, por pranë vlerës së vërtetë.",
+    "variations": [
+      "përafërsisht",
+      "afërsisht"
+    ],
+    "emoji": "≈📍"
+  },
+  "perimetër": {
+    "word": "perimetër",
+    "definition": "Shuma e gjatësive të të gjitha brinjëve të një figure.",
+    "variations": [
+      "perimetër",
+      "perimetri",
+      "perimetrin"
+    ],
+    "emoji": "📐🔷"
+  },
+  "periudhë": {
+    "word": "periudhë",
+    "definition": "Një kohë e caktuar që zgjat për disa ditë, javë ose muaj.",
+    "variations": [
+      "periudhë",
+      "periudha",
+      "periudha festive"
+    ],
+    "emoji": "📅⏳"
+  },
+  "përmasa": {
+    "word": "përmasa",
+    "definition": "Masa e një objekti, si gjatësia, gjerësia dhe lartësia e tij.",
+    "variations": [
+      "përmasë",
+      "përmasat",
+      "trepërmasore",
+      "dypërmasore"
+    ],
+    "emoji": "📏📐"
+  },
+  "përpunim": {
+    "word": "përpunim",
+    "definition": "Punë që bëhet mbi një material për ta kthyer në diçka të dobishme.",
+    "variations": [
+      "përpunim",
+      "përpunimi",
+      "përpunimit"
+    ],
+    "emoji": "🪵🛠️"
+  },
+  "përpunimi i të dhënave": {
+    "word": "përpunimi i të dhënave",
+    "definition": "Rregullimi dhe shikimi i të dhënave për të kuptuar çfarë tregojnë ato.",
+    "variations": [
+      "përpunim i të dhënave",
+      "përpunimi",
+      "përpunuar"
+    ],
+    "emoji": "📊🧠"
+  },
+  "peshore": {
+    "word": "peshore",
+    "definition": "Mjet që përdoret për të matur masën ose peshën e diçkaje.",
+    "variations": [
+      "peshore",
+      "peshorja",
+      "peshore të ndryshme",
+      "peshoret"
+    ],
+    "emoji": "⚖️🛍️"
+  },
+  "pikë": {
+    "word": "pikë",
+    "definition": "Shenjë shumë e vogël që tregon vetëm një vend ose pozicion.",
+    "variations": [
+      "pikë",
+      "pika",
+      "pikat"
+    ],
+    "emoji": "📍•"
+  },
+  "piramidë": {
+    "word": "piramidë",
+    "definition": "Trup gjeometrik me një bazë dhe faqe anësore që takohen në një majë.",
+    "variations": [
+      "piramida",
+      "piramidë me bazë katrore",
+      "piramidat"
+    ],
+    "emoji": "🔺🏜️"
+  },
+  "pjesa dhjetore": {
+    "word": "pjesa dhjetore",
+    "definition": "Pjesa e numrit dhjetor që ndodhet pas presjes.",
+    "variations": [
+      "pjesa dhjetore",
+      "pjesës dhjetore"
+    ],
+    "emoji": "🔢➡️"
+  },
+  "pjesa e plotë": {
+    "word": "pjesa e plotë",
+    "definition": "Pjesa e numrit dhjetor që ndodhet para presjes.",
+    "variations": [
+      "pjesa e plotë",
+      "pjesës së plotë"
+    ],
+    "emoji": "🔢⬅️"
+  },
+  "pjesë numerike": {
+    "word": "pjesë numerike",
+    "definition": "Pjesa e shprehjes që përbëhet vetëm nga numra.",
+    "variations": [
+      "pjesë numerike",
+      "pjesën numerike"
+    ],
+    "emoji": "🔢🧮"
+  },
+  "pjesëtim": {
+    "word": "pjesëtim",
+    "definition": "Veprimi me të cilin ndajmë një numër në pjesë të barabarta.",
+    "variations": [
+      "pjesëtim",
+      "pjesëtimi",
+      "pjesëtimit"
+    ],
+    "emoji": "➗🔢"
+  },
+  "pjesëtimi": {
+    "word": "pjesëtimi",
+    "definition": "Veprimi me të cilin një numër ndahet në pjesë të barabarta.",
+    "variations": [
+      "pjesëtim",
+      "pjesëtimi",
+      "pjesëtimit"
+    ],
+    "emoji": "➗🔢"
+  },
+  "pjesëtues": {
+    "word": "pjesëtues",
+    "definition": "Numri me të cilin pjesëtohet një numër tjetër.",
+    "variations": [
+      "pjesëtues",
+      "pjesëtuesi",
+      "pjesëtuesit"
+    ],
+    "emoji": "➗🔹"
+  },
+  "plotpjesëtueshmëri": {
+    "word": "plotpjesëtueshmëri",
+    "definition": "Veti e një numri që të pjesëtohet me një numër tjetër pa mbetje.",
+    "variations": [
+      "plotpjesëtueshmëri",
+      "plotpjesëtueshmëria",
+      "plotpjesëtueshmërisë"
+    ],
+    "emoji": "➗✅"
+  },
+  "popullsi": {
+    "word": "popullsi",
+    "definition": "Të gjithë njerëzit që jetojnë në një vend të caktuar.",
+    "variations": [
+      "popullsi",
+      "popullsia",
+      "popullsisë"
+    ],
+    "emoji": "👥🌍"
+  },
+  "pozicion": {
+    "word": "pozicion",
+    "definition": "Vendi ku ndodhet një pikë ose objekt.",
+    "variations": [
+      "pozicion",
+      "pozicioni",
+      "pozicione"
+    ],
+    "emoji": "📍🧭"
+  },
+  "prerëse": {
+    "word": "prerëse",
+    "definition": "Drejtëza që takohen ose priten në një pikë.",
+    "variations": [
+      "prerëse",
+      "prerës",
+      "priten"
+    ],
+    "emoji": "✖️📏"
+  },
+  "prerje": {
+    "word": "prerje",
+    "definition": "Bashkësia e elementeve që janë të përbashkëta në dy bashkësi.",
+    "variations": [
+      "prerje",
+      "prerja"
+    ],
+    "emoji": "∩✂️"
+  },
+  "presje dhjetore": {
+    "word": "presje dhjetore",
+    "definition": "Shenja që ndan pjesën e plotë nga pjesa dhjetore e numrit.",
+    "variations": [
+      "presje dhjetore",
+      "presja dhjetore",
+      "presjes dhjetore"
+    ],
+    "emoji": ",️⃣✂️"
+  },
+  "probabilitet": {
+    "word": "probabilitet",
+    "definition": "Mundësia ose gjasa që një ngjarje të ndodhë.",
+    "variations": [
+      "probabilitet",
+      "probabiliteti"
+    ],
+    "emoji": "🎲📐"
+  },
+  "procedurë": {
+    "word": "procedurë",
+    "definition": "Rradhë hapash që ndiqen për të zgjidhur një detyrë.",
+    "variations": [
+      "procedurë",
+      "procedura",
+      "procedurat"
+    ],
+    "emoji": "🪜📋"
+  },
+  "prodhim": {
+    "word": "prodhim",
+    "definition": "Rezultati që del nga shumëzimi i numrave.",
+    "variations": [
+      "prodhim",
+      "prodhimi",
+      "prodhimin"
+    ],
+    "emoji": "✖️✅"
+  },
+  "punësoj": {
+    "word": "punësoj",
+    "definition": "Marr dikë në punë për të kryer një detyrë.",
+    "variations": [
+      "punësoj",
+      "punësojë",
+      "punësuar",
+      "punësim"
+    ],
+    "emoji": "💼👥"
+  },
+  "qendër": {
+    "word": "qendër",
+    "definition": "Pika në mes të rrethit nga e cila të gjitha pikat e rrethit janë njësoj larg.",
+    "variations": [
+      "qendra",
+      "qendrën"
+    ],
+    "emoji": "📍⭕"
+  },
+  "qindëshe": {
+    "word": "qindëshe",
+    "definition": "Grup prej njëqind njësish ose vendi i qindësheve në numër.",
+    "variations": [
+      "qindëshet",
+      "qindëshen",
+      "qindëshes"
+    ],
+    "emoji": "💯🔢"
+  },
+  "qindmijëshe": {
+    "word": "qindmijëshe",
+    "definition": "Grup prej njëqind mijë njësish ose vendi i qindmijësheve në numër.",
+    "variations": [
+      "qindmijëshet",
+      "qindmijëshes"
+    ],
+    "emoji": "💯1️⃣0️⃣0️⃣0️⃣🔢"
+  },
+  "radhë e veprimeve": {
+    "word": "radhë e veprimeve",
+    "definition": "Rregullat që tregojnë cilin veprim duhet ta bëjmë më parë në një shprehje matematike.",
+    "variations": [
+      "radhë e veprimeve",
+      "radhës së veprimeve",
+      "radhën e veprimeve"
+    ],
+    "emoji": "📚🔢"
+  },
+  "radhis": {
+    "word": "radhis",
+    "definition": "I vendos gjërat ose numrat me radhë sipas një rregulli.",
+    "variations": [
+      "radhis",
+      "radhit",
+      "radhitur",
+      "radhitje"
+    ],
+    "emoji": "🔢↕️"
+  },
+  "radhitje": {
+    "word": "radhitje",
+    "definition": "Vendosja e numrave sipas rendit, për shembull nga më i madhi te më i vogli.",
+    "variations": [
+      "radhitje",
+      "radhiti",
+      "radhitja"
+    ],
+    "emoji": "↕️🔢"
+  },
+  "regjistruar": {
+    "word": "regjistruar",
+    "definition": "I shënuar zyrtarisht në një listë ose dokument.",
+    "variations": [
+      "regjistruar",
+      "regjistrohen",
+      "të regjistruar"
+    ],
+    "emoji": "📝✅"
+  },
+  "relacion": {
+    "word": "relacion",
+    "definition": "Lidhje ose marrëdhënie ndërmjet dy elementeve ose dy bashkësive.",
+    "variations": [
+      "relacion",
+      "relacioni",
+      "relacione",
+      "relacionet"
+    ],
+    "emoji": "🔗↔️"
+  },
+  "rend": {
+    "word": "rend",
+    "definition": "Pozita që ka një shifër brenda një numri.",
+    "variations": [
+      "rende",
+      "rendi",
+      "rendet"
+    ],
+    "emoji": "📏🔢"
+  },
+  "rendit": {
+    "word": "rendit",
+    "definition": "Vendos numrat në radhë, për shembull nga më i vogli te më i madhi.",
+    "variations": [
+      "rendit",
+      "renditi",
+      "renditje",
+      "renditen"
+    ],
+    "emoji": "📋⬆️"
+  },
+  "repart": {
+    "word": "repart",
+    "definition": "Pjesë e veçantë e spitalit ku trajtohen pacientë të caktuar.",
+    "variations": [
+      "repart",
+      "reparte",
+      "reparti",
+      "repartet"
+    ],
+    "emoji": "🏥📍"
+  },
+  "rezultat": {
+    "word": "rezultat",
+    "definition": "Ajo që del ose ndodh pas një veprimi ose prove.",
+    "variations": [
+      "rezultat",
+      "rezultati",
+      "rezultate"
+    ],
+    "emoji": "✅📌"
+  },
+  "rrafsh": {
+    "word": "rrafsh",
+    "definition": "Sipërfaqe e rrafshët që mund të mendohet se vazhdon pa fund në gjatësi dhe gjerësi.",
+    "variations": [
+      "rrafsh",
+      "rrafshi",
+      "rrafshit",
+      "rrafshe"
+    ],
+    "emoji": "⬜📐"
+  },
+  "rregull": {
+    "word": "rregull",
+    "definition": "Mënyra sipas së cilës vazhdon një model ose një varg.",
+    "variations": [
+      "rregull",
+      "rregulla",
+      "rregullat",
+      "rregullën"
+    ],
+    "emoji": "📘📐"
+  },
+  "rresht": {
+    "word": "rresht",
+    "definition": "Vijë e kutive ose e numrave që shkon nga e majta në të djathtë.",
+    "variations": [
+      "rresht",
+      "rreshta",
+      "rreshtit",
+      "rresht dhe shtyllë"
+    ],
+    "emoji": "↔️🔢"
+  },
+  "rreth": {
+    "word": "rreth",
+    "definition": "Figurë e rrumbullakët që nuk ka brinjë dhe nuk ka kulme.",
+    "variations": [
+      "rrethi",
+      "rrethore",
+      "rrethe"
+    ],
+    "emoji": "⭕🔵"
+  },
+  "rreze": {
+    "word": "rreze",
+    "definition": "Segment që lidh qendrën e rrethit me një pikë të rrethit.",
+    "variations": [
+      "rrezja",
+      "rreze të rrethit",
+      "rrezet"
+    ],
+    "emoji": "📏⭕"
+  },
+  "rritet": {
+    "word": "rritet",
+    "definition": "Bëhet më i madh në numër ose sasi.",
+    "variations": [
+      "rritet",
+      "rrit",
+      "u rriten"
+    ],
+    "emoji": "📈⬆️"
+  },
+  "rrjet koordinativ": {
+    "word": "rrjet koordinativ",
+    "definition": "Vija të kryqëzuara që ndihmojnë për të gjetur dhe vendosur pika me koordinata.",
+    "variations": [
+      "rrjet koordinativ",
+      "rrjeti koordinativ",
+      "rrjetin koordinativ"
+    ],
+    "emoji": "#️⃣📍📏"
+  },
+  "rrjetë": {
+    "word": "rrjetë",
+    "definition": "Vizatim i hapur i faqeve të një trupi gjeometrik, që mund të paloset për të formuar trupin.",
+    "variations": [
+      "rrjeta",
+      "rrjetën",
+      "rrjeta e kubit"
+    ],
+    "emoji": "✂️📄🧊"
+  },
+  "rrotullim": {
+    "word": "rrotullim",
+    "definition": "Lëvizje rreth një qendre ose rreth një objekti tjetër.",
+    "variations": [
+      "rrotullim",
+      "rrotullime",
+      "rrotullohet"
+    ],
+    "emoji": "🪐🔄"
+  },
+  "rrumbullakim": {
+    "word": "rrumbullakim",
+    "definition": "Ndryshimi i një numri në një numër më të afërt e më të thjeshtë, si 80 ose 100.",
+    "variations": [
+      "rrumbullakimi",
+      "rrumbullakohet",
+      "rrumbullakuar"
+    ],
+    "emoji": "🔄🔢"
+  },
+  "rrumbullakoj": {
+    "word": "rrumbullakoj",
+    "definition": "E kthej një numër në vlerën më të afërt sipas një vendi të caktuar, si dhjetëshe ose qindëshe.",
+    "variations": [
+      "rrumbullakoj",
+      "rrumbullakohet",
+      "rrumbullakuar",
+      "rrumbullakim"
+    ],
+    "emoji": "🔄🔢"
+  },
+  "segment": {
+    "word": "segment",
+    "definition": "Pjesë e një vije të drejtë që është e kufizuar në të dy skajet.",
+    "variations": [
+      "segment",
+      "segmenti",
+      "segmentit",
+      "segmentet"
+    ],
+    "emoji": "📏🔹"
+  },
+  "sekondë": {
+    "word": "sekondë",
+    "definition": "Njësi shumë e vogël për matjen e kohës.",
+    "variations": [
+      "sekondë",
+      "sekonda",
+      "sekondat"
+    ],
+    "emoji": "⏱️1️⃣"
+  },
+  "sekuencë": {
+    "word": "sekuencë",
+    "definition": "Radhitje e gjërave ose e numrave në një rend të caktuar.",
+    "variations": [
+      "sekuencë",
+      "sekuenca",
+      "sekuenca që përsëriten"
+    ],
+    "emoji": "🔢🪜"
+  },
+  "seri": {
+    "word": "seri",
+    "definition": "Grup elementesh që vijnë njëri pas tjetrit në një rend.",
+    "variations": [
+      "seri",
+      "seri numerike",
+      "seria"
+    ],
+    "emoji": "📚➡️"
+  },
+  "sferë": {
+    "word": "sferë",
+    "definition": "Trup gjeometrik i rrumbullakët pa faqe të sheshta, si topi.",
+    "variations": [
+      "sfera",
+      "sferän",
+      "sferät"
+    ],
+    "emoji": "⚽🌍"
+  },
+  "shenja e krahasimit": {
+    "word": "shenja e krahasimit",
+    "definition": "Shenjë që tregon marrëdhënien mes dy numrave, si <, > ose =.",
+    "variations": [
+      "shenjat e krahasimit",
+      "shenjën e krahasimit"
+    ],
+    "emoji": "<>🟰"
+  },
+  "shenjë më e madhe": {
+    "word": "shenjë më e madhe",
+    "definition": "Shenja > që tregon se numri në njërën anë është më i madh se tjetri.",
+    "variations": [
+      "më e madhe",
+      "shenjë më e madhe",
+      ">"
+    ],
+    "emoji": "⬆️📏"
+  },
+  "shenjë më e vogël": {
+    "word": "shenjë më e vogël",
+    "definition": "Shenja < që tregon se numri në njërën anë është më i vogël se tjetri.",
+    "variations": [
+      "më e vogël",
+      "shenjë më e vogël",
+      "<"
+    ],
+    "emoji": "⬇️📏"
+  },
+  "shifër": {
+    "word": "shifër",
+    "definition": "Secili simbol nga 0 deri në 9 që përdoret për të shkruar numrat.",
+    "variations": [
+      "shifra",
+      "shifrat",
+      "shifrës"
+    ],
+    "emoji": "0️⃣1️⃣🔢"
+  },
+  "shikim": {
+    "word": "shikim",
+    "definition": "Numri i herëve që diçka është parë, sidomos në internet.",
+    "variations": [
+      "shikim",
+      "shikime",
+      "shikimi",
+      "shikimet"
+    ],
+    "emoji": "👀💻"
+  },
+  "shikues": {
+    "word": "shikues",
+    "definition": "Njeri që sheh një ndeshje, lojë ose ngjarje.",
+    "variations": [
+      "shikues",
+      "shikuesi",
+      "shikuesit"
+    ],
+    "emoji": "👀🏟️"
+  },
+  "shkallë": {
+    "word": "shkallë",
+    "definition": "Njësi matëse që përdoret për të treguar madhësinë e këndit.",
+    "variations": [
+      "shkalla",
+      "shkallët"
+    ],
+    "emoji": "°📐"
+  },
+  "shkrimi i numrave": {
+    "word": "shkrimi i numrave",
+    "definition": "Shkrimi i numrave me shifra ose me fjalë.",
+    "variations": [
+      "shkrimi i numrave",
+      "shkrim i numrave",
+      "shkruaj numrin"
+    ],
+    "emoji": "✏️🔢"
+  },
+  "shndërrim": {
+    "word": "shndërrim",
+    "definition": "Kalimi i një njësie matëse në një tjetër, si nga orë në minuta.",
+    "variations": [
+      "shndërrim",
+      "shndërrime",
+      "shndërrimet"
+    ],
+    "emoji": "🔄⏳"
+  },
+  "shndërroje": {
+    "word": "shndërroje",
+    "definition": "Ktheje një madhësi nga një njësi matëse në një njësi tjetër.",
+    "variations": [
+      "shndërroje",
+      "shndërroj",
+      "shndërrim",
+      "shndërruar"
+    ],
+    "emoji": "🔄📐"
+  },
+  "shpenzim": {
+    "word": "shpenzim",
+    "definition": "Paratë që përdoren për të blerë diçka ose për një nevojë.",
+    "variations": [
+      "shpenzim",
+      "shpenzime",
+      "shpenzimet"
+    ],
+    "emoji": "💸🛍️"
+  },
+  "shpërndaj": {
+    "word": "shpërndaj",
+    "definition": "Ndaj ose dërgoj diçka në vende të ndryshme.",
+    "variations": [
+      "shpërndaj",
+      "shpërndan",
+      "shpërndarë",
+      "shpërndarje"
+    ],
+    "emoji": "📦🚚"
+  },
+  "shprehje": {
+    "word": "shprehje",
+    "definition": "Grup numrash, shenjash ose fjalësh që paraqet një veprim ose një ide në matematikë.",
+    "variations": [
+      "shprehje",
+      "shprehja",
+      "shprehjet"
+    ],
+    "emoji": "📝🔢"
+  },
+  "shprehje numerike": {
+    "word": "shprehje numerike",
+    "definition": "Shprehje e formuar me numra dhe veprime matematike.",
+    "variations": [
+      "shprehje numerike",
+      "shprehjet numerike"
+    ],
+    "emoji": "🔢🧮"
+  },
+  "shprehje shkronjore": {
+    "word": "shprehje shkronjore",
+    "definition": "Shprehje matematike që përmban numra, veprime dhe edhe shkronja.",
+    "variations": [
+      "shprehje shkronjore",
+      "shprehjet shkronjore"
+    ],
+    "emoji": "🔠🧮"
+  },
+  "shtrat": {
+    "word": "shtrat",
+    "definition": "Vend ku pushon ose qëndron një pacient në spital.",
+    "variations": [
+      "shtrat",
+      "shtretër",
+      "shtrati",
+      "shtretërit"
+    ],
+    "emoji": "🛏️🏥"
+  },
+  "shtyllë": {
+    "word": "shtyllë",
+    "definition": "Vijë e kutive ose e numrave që shkon nga lart poshtë.",
+    "variations": [
+      "shtyllë",
+      "shtylla",
+      "shtyllë të jenë",
+      "shtyllat"
+    ],
+    "emoji": "↕️🔢"
+  },
+  "shuma": {
+    "word": "shuma",
+    "definition": "Rezultati që del kur mbledhim numra.",
+    "variations": [
+      "shumë",
+      "shuma",
+      "shumën"
+    ],
+    "emoji": "➕🟰"
+  },
+  "shumë": {
+    "word": "shumë",
+    "definition": "Rezultati që del kur mbledhim dy ose më shumë numra.",
+    "variations": [
+      "shumë",
+      "shuma",
+      "shumën"
+    ],
+    "emoji": "➕✅"
+  },
+  "shumëfish": {
+    "word": "shumëfish",
+    "definition": "Numër që del kur një numër shumëzohet me një tjetër.",
+    "variations": [
+      "shumëfish",
+      "shumëfisha",
+      "shumëfishat"
+    ],
+    "emoji": "🔁🔢"
+  },
+  "shumëfishi më i vogël i përbashkët": {
+    "word": "shumëfishi më i vogël i përbashkët",
+    "definition": "Numri më i vogël që është shumëfish i përbashkët i dy ose më shumë numrave.",
+    "variations": [
+      "shmvp",
+      "shumëfishi më i vogël i përbashkët"
+    ],
+    "emoji": "🔢📘"
+  },
+  "shumëkëndësh": {
+    "word": "shumëkëndësh",
+    "definition": "Figurë gjeometrike e mbyllur që ka disa brinjë të drejta.",
+    "variations": [
+      "shumëkëndësh",
+      "shumëkëndëshi",
+      "shumëkëndëshave"
+    ],
+    "emoji": "🔺⬠"
+  },
+  "shumëzim": {
+    "word": "shumëzim",
+    "definition": "Veprimi me të cilin shtojmë të njëjtin numër disa herë.",
+    "variations": [
+      "shumëzim",
+      "shumëzimi",
+      "shumëzimit"
+    ],
+    "emoji": "✖️🔢"
+  },
+  "shumëzim i kryqëzuar": {
+    "word": "shumëzim i kryqëzuar",
+    "definition": "Mënyrë për të krahasuar ose punuar me thyesa duke shumëzuar numrat në mënyrë të kryqëzuar.",
+    "variations": [
+      "shumëzojmë në mënyrë të kryqëzuar",
+      "shumëzimi i kryqëzuar"
+    ],
+    "emoji": "✖️❌🔢"
+  },
+  "shumëzimi": {
+    "word": "shumëzimi",
+    "definition": "Veprimi me të cilin gjejmë sa bëjnë grupe të barabarta të një numri.",
+    "variations": [
+      "shumëzim",
+      "shumëzimi",
+      "shumëzimit"
+    ],
+    "emoji": "✖️🔢"
+  },
+  "simbol": {
+    "word": "simbol",
+    "definition": "Shenjë që përdoret për të paraqitur një ide ose veprim në matematikë.",
+    "variations": [
+      "simbol",
+      "simboli",
+      "simbolet"
+    ],
+    "emoji": "∈∉🔣"
+  },
+  "simetri": {
+    "word": "simetri",
+    "definition": "Kur dy pjesë të një figure janë të njëjta dhe përputhen si në pasqyrë.",
+    "variations": [
+      "simetri",
+      "simetria",
+      "simetrike"
+    ],
+    "emoji": "🪞🦋"
+  },
+  "sipërfaqe": {
+    "word": "sipërfaqe",
+    "definition": "Pjesa e jashtme ose zona që mbulon një figurë ose objekt.",
+    "variations": [
+      "sipërfaqe",
+      "sipërfaqes",
+      "sipërfaqja"
+    ],
+    "emoji": "📏⬜"
+  },
+  "sipërfaqe e lakuar": {
+    "word": "sipërfaqe e lakuar",
+    "definition": "Sipërfaqe që nuk është e sheshtë, por e rrumbullakët ose e përkulur.",
+    "variations": [
+      "sipërfaqe të lakuar",
+      "sipërfaqja e lakuar",
+      "sipërfaqe e lakuar"
+    ],
+    "emoji": "⭕🌊"
+  },
+  "sistemi metrik dhjetor": {
+    "word": "sistemi metrik dhjetor",
+    "definition": "Sistem matjeje që përdor njësi si metri, centimetri dhe kilometri, të lidhura me 10.",
+    "variations": [
+      "sistemi metrik dhjetor",
+      "Sistemi Metrik Dhjetor"
+    ],
+    "emoji": "📐🌍🔟"
+  },
+  "skelet": {
+    "word": "skelet",
+    "definition": "Forma e jashtme e një trupi e ndërtuar vetëm me brinjë dhe kulme, pa faqe të mbuluara.",
+    "variations": [
+      "skeleti",
+      "skeletin"
+    ],
+    "emoji": "🧱📦"
+  },
+  "spital": {
+    "word": "spital",
+    "definition": "Vend ku mjekohen njerëzit e sëmurë ose të lënduar.",
+    "variations": [
+      "spital",
+      "spitali",
+      "spitale"
+    ],
+    "emoji": "🏥🩺"
+  },
+  "staf mbështetës": {
+    "word": "staf mbështetës",
+    "definition": "Punonjës që ndihmojnë funksionimin e një vendi pune, edhe pse nuk bëjnë punën kryesore.",
+    "variations": [
+      "staf mbështetës",
+      "stafi mbështetës"
+    ],
+    "emoji": "👥🤝"
+  },
+  "statistika": {
+    "word": "statistika",
+    "definition": "Të dhëna me numra që tregojnë informata për njerëz, vende ose gjëra.",
+    "variations": [
+      "statistika",
+      "statistikat"
+    ],
+    "emoji": "📊📈"
+  },
+  "statistikë": {
+    "word": "statistikë",
+    "definition": "Fusha që merret me mbledhjen, paraqitjen dhe studimin e të dhënave.",
+    "variations": [
+      "statistikë",
+      "statistika"
+    ],
+    "emoji": "📊📚"
+  },
+  "student": {
+    "word": "student",
+    "definition": "Njeri që mëson në shkollë të lartë ose në konvikt sipas detyrës.",
+    "variations": [
+      "student",
+      "studentë",
+      "studenti",
+      "studentët"
+    ],
+    "emoji": "🎓📚"
+  },
+  "Sudoku": {
+    "word": "Sudoku",
+    "definition": "Lojë me numra ku numrat vendosen në kuti sipas rregullave të caktuara pa u përsëritur.",
+    "variations": [
+      "Sudoku",
+      "Sudokun",
+      "Sudokun tënd"
+    ],
+    "emoji": "🧩🔢"
+  },
+  "syprinë": {
+    "word": "syprinë",
+    "definition": "Madhësia e sipërfaqes që zë një figurë.",
+    "variations": [
+      "syprinë",
+      "syprina",
+      "syprinën"
+    ],
+    "emoji": "⬛📐"
+  },
+  "tabelë": {
+    "word": "tabelë",
+    "definition": "Vend ku të dhënat paraqiten të radhitura në rreshta dhe kolona.",
+    "variations": [
+      "tabelë",
+      "tabela",
+      "tabelën"
+    ],
+    "emoji": "📊🗂️"
+  },
+  "tatim": {
+    "word": "tatim",
+    "definition": "Shumë parash që paguhet për shtetin.",
+    "variations": [
+      "tatim",
+      "tatimi",
+      "tatimin"
+    ],
+    "emoji": "💸🏛️"
+  },
+  "të dhëna": {
+    "word": "të dhëna",
+    "definition": "Informacione ose fakte që mblidhen për t’u parë, krahasuar dhe kuptuar.",
+    "variations": [
+      "e dhënë",
+      "të dhëna"
+    ],
+    "emoji": "📊📝"
+  },
+  "të dhjetat": {
+    "word": "të dhjetat",
+    "definition": "Vlera e shifrës së parë pas presjes dhjetore. Tregon pjesë nga 10.",
+    "variations": [
+      "e dhjeta",
+      "të dhjetat",
+      "dhjetat"
+    ],
+    "emoji": "🔟1️⃣"
+  },
+  "të mijtat": {
+    "word": "të mijtat",
+    "definition": "Vlera e shifrës së tretë pas presjes dhjetore. Tregon pjesë nga 1000.",
+    "variations": [
+      "e mijta",
+      "të mijtat",
+      "mijtat"
+    ],
+    "emoji": "1️⃣0️⃣0️⃣"
+  },
+  "të qindtat": {
+    "word": "të qindtat",
+    "definition": "Vlera e shifrës së dytë pas presjes dhjetore. Tregon pjesë nga 100.",
+    "variations": [
+      "e qindta",
+      "të qindtat",
+      "qindtat"
+    ],
+    "emoji": "💯2️⃣"
+  },
+  "televizor": {
+    "word": "televizor",
+    "definition": "Pajisje elektronike me ekran për të parë programe dhe video.",
+    "variations": [
+      "televizor",
+      "televizorë",
+      "televizori",
+      "televizorët"
+    ],
+    "emoji": "📺🔌"
+  },
+  "temperaturë": {
+    "word": "temperaturë",
+    "definition": "Matje që tregon sa e nxehtë ose sa e ftohtë është diçka.",
+    "variations": [
+      "temperatura",
+      "temperaturën"
+    ],
+    "emoji": "🌡️☀️❄️"
+  },
+  "tentativë": {
+    "word": "tentativë",
+    "definition": "Provë për të gjetur zgjidhjen e saktë.",
+    "variations": [
+      "tentativë",
+      "tentativës",
+      "me tentativë"
+    ],
+    "emoji": "🧠🔍"
+  },
+  "tërësi": {
+    "word": "tërësi",
+    "definition": "E tëra ose i gjithë grupi nga i cili merret një pjesë.",
+    "variations": [
+      "tërësi",
+      "tërësia",
+      "tërësisë",
+      "tërësive"
+    ],
+    "emoji": "🔵📦"
+  },
+  "term": {
+    "word": "term",
+    "definition": "Çdo pjesë e një shprehjeje matematike që ndahet nga mbledhja ose zbritja.",
+    "variations": [
+      "term",
+      "terma",
+      "termat"
+    ],
+    "emoji": "🔣🧮"
+  },
+  "thjeshtim": {
+    "word": "thjeshtim",
+    "definition": "Veprim te thyesat kur pjesëtojmë numëruesin dhe emëruesin me të njëjtin numër, pa ndryshuar vlerën e thyesës.",
+    "variations": [
+      "thjeshtim",
+      "thjeshtimi",
+      "thjeshto",
+      "thjeshtuar"
+    ],
+    "emoji": "📉➗"
+  },
+  "thyesa të barabarta": {
+    "word": "thyesa të barabarta",
+    "definition": "Thyesa që duken ndryshe, por kanë të njëjtën vlerë.",
+    "variations": [
+      "thyesat e barabarta",
+      "thyesa ekuivalente"
+    ],
+    "emoji": "⚖️➗"
+  },
+  "thyesë": {
+    "word": "thyesë",
+    "definition": "Numër që tregon një pjesë të një tërësie. Shkruhet me numërues sipër dhe emërues poshtë, si 3/4.",
+    "variations": [
+      "thyesë",
+      "thyesa",
+      "thyesat",
+      "thyese"
+    ],
+    "emoji": "➗🧩"
+  },
+  "thyesë e parregullt": {
+    "word": "thyesë e parregullt",
+    "definition": "Thyesë ku numëruesi është më i madh ose i barabartë me emëruesin.",
+    "variations": [
+      "thyesë e parregullt",
+      "thyesat e parregullta"
+    ],
+    "emoji": "🔢⚖️"
+  },
+  "thyesë e rregullt": {
+    "word": "thyesë e rregullt",
+    "definition": "Thyesë ku numëruesi është më i vogël se emëruesi, prandaj vlera e saj është më e vogël se 1.",
+    "variations": [
+      "thyesa e rregullt",
+      "thyesa të rregullta"
+    ],
+    "emoji": "➗⬇️"
+  },
+  "thyesë jo e rregullt": {
+    "word": "thyesë jo e rregullt",
+    "definition": "Thyesë ku numëruesi është më i madh se emëruesi, prandaj vlera e saj është më e madhe se 1.",
+    "variations": [
+      "thyesa jo e rregullt",
+      "thyesa jo të rregullta"
+    ],
+    "emoji": "➗⬆️"
+  },
+  "ton": {
+    "word": "ton",
+    "definition": "Njësi shumë e madhe për matjen e masës së ngarkesave të rënda.",
+    "variations": [
+      "ton",
+      "toni",
+      "tonë",
+      "t"
+    ],
+    "emoji": "🚚⚖️"
+  },
+  "trapez": {
+    "word": "trapez",
+    "definition": "Katërkëndësh që ka një çift brinjësh paralele.",
+    "variations": [
+      "trapezi",
+      "trapezë",
+      "trapezët"
+    ],
+    "emoji": "🔷📐"
+  },
+  "trekëndësh": {
+    "word": "trekëndësh",
+    "definition": "Figurë gjeometrike me tri brinjë dhe tri kënde.",
+    "variations": [
+      "trekëndësh",
+      "trekëndëshi",
+      "trekëndëshit",
+      "trekëndësha"
+    ],
+    "emoji": "🔺📐"
+  },
+  "trup": {
+    "word": "trup",
+    "definition": "Objekt që ka gjatësi, gjerësi dhe lartësi.",
+    "variations": [
+      "trup",
+      "trupi",
+      "trupat",
+      "trupave"
+    ],
+    "emoji": "📦🔷"
+  },
+  "trup gjeometrik": {
+    "word": "trup gjeometrik",
+    "definition": "Figurë që ka tri përmasa: gjatësinë, gjerësinë dhe lartësinë.",
+    "variations": [
+      "trupat gjeometrikë",
+      "trupi gjeometrik"
+    ],
+    "emoji": "📐🧊"
+  },
+  "udhëtar": {
+    "word": "udhëtar",
+    "definition": "Njeri që shkon nga një vend në një vend tjetër me mjet udhëtimi.",
+    "variations": [
+      "udhëtar",
+      "udhëtarë",
+      "udhëtari",
+      "udhëtarët"
+    ],
+    "emoji": "🧳✈️"
+  },
+  "uebfaqe": {
+    "word": "uebfaqe",
+    "definition": "Faqe në internet ku lexojmë ose shohim përmbajtje.",
+    "variations": [
+      "uebfaqe",
+      "uebfaqja",
+      "uebfaqeje"
+    ],
+    "emoji": "💻🌐"
+  },
+  "uniformë": {
+    "word": "uniformë",
+    "definition": "Veshje e njëjtë që përdoret nga një grup i caktuar.",
+    "variations": [
+      "uniformë",
+      "uniforma",
+      "uniformat"
+    ],
+    "emoji": "👕🎽"
+  },
+  "union": {
+    "word": "union",
+    "definition": "Bashkësia që përmban të gjitha elementet e dy bashkësive.",
+    "variations": [
+      "union",
+      "unioni"
+    ],
+    "emoji": "∪➕"
+  },
+  "vagon": {
+    "word": "vagon",
+    "definition": "Pjesë e trenit ku ulen njerëzit ose vendosen gjëra.",
+    "variations": [
+      "vagon",
+      "vagonë",
+      "vagonët"
+    ],
+    "emoji": "🚆🪑"
+  },
+  "varg": {
+    "word": "varg",
+    "definition": "Rend i numrave ose i figurave që vazhdon sipas një rregulle.",
+    "variations": [
+      "varg",
+      "vargje",
+      "vargu",
+      "vargjet"
+    ],
+    "emoji": "🔢➡️"
+  },
+  "variabël": {
+    "word": "variabël",
+    "definition": "Emër tjetër për shkronjën që tregon një vlerë që mund të ndryshojë.",
+    "variations": [
+      "variabël",
+      "variabla",
+      "variablës"
+    ],
+    "emoji": "🔤📐"
+  },
+  "varshmëri": {
+    "word": "varshmëri",
+    "definition": "Lidhja ose ndikimi që ka një gjë te një tjetër.",
+    "variations": [
+      "varshmëri",
+      "varshmëria",
+      "varshmërisë"
+    ],
+    "emoji": "🔗📘"
+  },
+  "vëllim": {
+    "word": "vëllim",
+    "definition": "Hapësira që zë një trup në gjatësi, gjerësi dhe lartësi.",
+    "variations": [
+      "vëllim",
+      "vëllimi",
+      "vëllimit"
+    ],
+    "emoji": "📦🧊"
+  },
+  "vend": {
+    "word": "vend",
+    "definition": "Pozita që ka një shifër në numër dhe që tregon vlerën e saj.",
+    "variations": [
+      "vend",
+      "vendi",
+      "vende",
+      "vendin"
+    ],
+    "emoji": "📍🔢"
+  },
+  "vendvlerë": {
+    "word": "vendvlerë",
+    "definition": "Vlera që ka një shifër sipas vendit ku ndodhet në numër.",
+    "variations": [
+      "vendvlera",
+      "vendvlerën",
+      "vendvlerat"
+    ],
+    "emoji": "📍🔢"
+  },
+  "veprim i kundërt": {
+    "word": "veprim i kundërt",
+    "definition": "Veprim që e kthen mbrapsht një veprim tjetër, si mbledhja me zbritjen.",
+    "variations": [
+      "veprim i kundërt",
+      "veprimin e kundërt",
+      "veprime të kundërta"
+    ],
+    "emoji": "🔄➕➖"
+  },
+  "veti": {
+    "word": "veti",
+    "definition": "Rregull ose cilësi që tregon si sillet një veprim matematikor.",
+    "variations": [
+      "veti",
+      "vetia",
+      "vetitë"
+    ],
+    "emoji": "📘🔢"
+  },
+  "vëzhgim": {
+    "word": "vëzhgim",
+    "definition": "Mbikëqyrje ose shikim i kujdesshëm i diçkaje për të mbajtur shënime.",
+    "variations": [
+      "vëzhguar",
+      "vëzhgim",
+      "vëzhgon"
+    ],
+    "emoji": "👀📝"
+  },
+  "vijë thyesore": {
+    "word": "vijë thyesore",
+    "definition": "Vija në mes të thyesës që ndan numëruesin nga emëruesi.",
+    "variations": [
+      "vija thyesore",
+      "vijës thyesore"
+    ],
+    "emoji": "➖🔢"
+  },
+  "vit": {
+    "word": "vit",
+    "definition": "Kohë prej 12 muajsh.",
+    "variations": [
+      "vit",
+      "viti",
+      "vite",
+      "vitet"
+    ],
+    "emoji": "🎉📅"
+  },
+  "vit i brishtë": {
+    "word": "vit i brishtë",
+    "definition": "Vit që ka 366 ditë.",
+    "variations": [
+      "vit i brishtë",
+      "viti i brishtë"
+    ],
+    "emoji": "📅🗓️"
+  },
+  "vlerë": {
+    "word": "vlerë",
+    "definition": "Rezultati ose kuptimi numerik që ka një numër ose shprehje.",
+    "variations": [
+      "vlerë",
+      "vlera",
+      "vlerën"
+    ],
+    "emoji": "💯🔢"
+  },
+  "vonesë": {
+    "word": "vonesë",
+    "definition": "Gjendje kur diçka ndodh më vonë se koha e planifikuar.",
+    "variations": [
+      "vonesë",
+      "vonesa",
+      "vonesën",
+      "vonesat"
+    ],
+    "emoji": "⏰⌛"
+  },
+  "zar": {
+    "word": "zar",
+    "definition": "Kub i vogël i lojës me numra nga 1 deri në 6.",
+    "variations": [
+      "zar",
+      "zari",
+      "zare"
+    ],
+    "emoji": "🎲"
+  },
+  "zbërthim": {
+    "word": "zbërthim",
+    "definition": "Shkrimi i një numri sipas pjesëve të tij, si mijëshe, qindëshe, dhjetëshe dhe njëshe.",
+    "variations": [
+      "zbërthim",
+      "zbërthimi",
+      "zbërthimit"
+    ],
+    "emoji": "🧩🔢"
+  },
+  "zbritës": {
+    "word": "zbritës",
+    "definition": "Numri që zbritet nga një numër tjetër.",
+    "variations": [
+      "zbritës",
+      "zbritësi"
+    ],
+    "emoji": "➖🔢"
+  },
+  "zbritësi": {
+    "word": "zbritësi",
+    "definition": "Numri që zbritet nga një numër tjetër.",
+    "variations": [
+      "zbritësi",
+      "zbritësit"
+    ],
+    "emoji": "➖🔹"
+  },
+  "zbritja": {
+    "word": "zbritja",
+    "definition": "Veprimi me të cilin heqim një numër nga një numër tjetër për të gjetur sa mbetet ose sa është dallimi.",
+    "variations": [
+      "zbritje",
+      "zbritja",
+      "zbritjes"
+    ],
+    "emoji": "➖🔢"
+  },
+  "zbritje": {
+    "word": "zbritje",
+    "definition": "Veprimi me të cilin heqim një numër nga një numër tjetër për të gjetur ndryshimin.",
+    "variations": [
+      "zbritje",
+      "zbritja",
+      "zbritjes"
+    ],
+    "emoji": "➖🔢"
+  },
+  "zbritje e thyesave": {
+    "word": "zbritje e thyesave",
+    "definition": "Veprimi i heqjes së një thyese nga një tjetër për të gjetur ndryshimin.",
+    "variations": [
+      "zbritja e thyesave",
+      "zbritjen"
+    ],
+    "emoji": "➖➗"
+  },
+  "zero": {
+    "word": "zero",
+    "definition": "Numri 0, që tregon mungesë sasie dhe përdoret shumë në llogaritje.",
+    "variations": [
+      "zero",
+      "zerot"
+    ],
+    "emoji": "0️⃣🔢"
+  },
+  "zgjerim": {
+    "word": "zgjerim",
+    "definition": "Veprim te thyesat kur shumëzojmë numëruesin dhe emëruesin me të njëjtin numër, pa ndryshuar vlerën e thyesës.",
+    "variations": [
+      "zgjerim",
+      "zgjerimi",
+      "zgjero",
+      "zgjeruar"
+    ],
+    "emoji": "📈➗"
+  },
+  "zgjerim i thyesës": {
+    "word": "zgjerim i thyesës",
+    "definition": "Kur shumëzojmë numëruesin dhe emëruesin me të njëjtin numër, pa e ndryshuar vlerën e thyesës.",
+    "variations": [
+      "zgjerojmë",
+      "zgjerohet",
+      "zgjeruar"
+    ],
+    "emoji": "↔️✖️"
+  },
+  "zgjidhje": {
+    "word": "zgjidhje",
+    "definition": "Përgjigjja e saktë e një detyre ose problemi.",
+    "variations": [
+      "zgjidhje",
+      "zgjidhja",
+      "zgjidhje të"
+    ],
+    "emoji": "✅🧠"
+  },
+  "zvogëlohet": {
+    "word": "zvogëlohet",
+    "definition": "Bëhet më i vogël në vlerë ose në sasi.",
+    "variations": [
+      "zvogëlohet",
+      "zvogëloj",
+      "zvogëlojmë",
+      "zvogëluar"
+    ],
+    "emoji": "📉➖"
+  }
+}
